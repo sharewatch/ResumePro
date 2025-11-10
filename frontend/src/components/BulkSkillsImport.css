@@ -16,10 +16,6 @@
 .bulk-skills-import * {
   font-family: inherit !important;
 }
-  z-index: 1000;
-  padding: 1rem;
-  overflow-y: auto;
-}
 
 .import-card {
   max-width: 800px;
