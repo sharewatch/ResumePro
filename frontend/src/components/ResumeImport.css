@@ -16,9 +16,6 @@
 .resume-import * {
   font-family: inherit !important;
 }
-  z-index: 1000;
-  padding: 1rem;
-}
 
 .import-card {
   max-width: 600px;
