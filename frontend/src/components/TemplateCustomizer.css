@@ -168,6 +168,31 @@
   width: 100%;
 }
 
+/* Select Dropdown Fix */
+.form-field select,
+.form-field [data-radix-select-trigger] {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.form-field select:hover,
+.form-field [data-radix-select-trigger]:hover {
+  border-color: #cbd5e1;
+}
+
+.form-field select:focus,
+.form-field [data-radix-select-trigger]:focus {
+  outline: none;
+  border-color: #1e40af;
+  box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.1);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .template-customizer {
