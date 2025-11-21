@@ -465,6 +465,12 @@
   z-index: 1000;
   overflow-y: auto;
   animation: slideInRight 0.3s ease-out;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+}
+
+.ai-panel * {
+  font-family: inherit !important;
 }
 
 @keyframes slideInRight {
