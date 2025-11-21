@@ -18,7 +18,7 @@
   border-bottom: 1px solid var(--border-color);
   padding: 1rem 2rem;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   box-shadow: var(--shadow-sm);
   position: sticky;
@@ -26,6 +26,14 @@
   z-index: 100;
   backdrop-filter: blur(10px);
   background: rgba(255, 255, 255, 0.95);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1400px;
 }
 
 .header-left {
