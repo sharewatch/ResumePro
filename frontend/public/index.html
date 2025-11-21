@@ -478,6 +478,243 @@
 <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
+    
+    <!-- Landing Page Content (visible when root is empty) -->
+    <div id="landing-page">
+        <nav>
+            <div class="logo" onclick="scrollToTop()">
+                <div class="logo-icon">📄</div>
+                <div class="logo-text">
+                    <h1>Resume Builder Pro</h1>
+                    <p>AI-Powered</p>
+                </div>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-secondary" onclick="handleSignIn()">Sign In</button>
+                <button class="btn-primary" onclick="handleGetStarted()">Get Started Free</button>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Build Your <span class="highlight">Professional Resume</span> in Minutes</h2>
+                <p>Create an ATS-optimized resume with AI-powered assistance, choose from professional templates, and land your dream job faster</p>
+                <div class="cta-group">
+                    <button class="btn-cta" onclick="handleCreateResume()">Create My Resume Free →</button>
+                </div>
+                <div class="trust-badge">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                    </svg>
+                    <span>No credit card required • Free forever</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="resume-mockup">
+                    <div class="resume-header">
+                        <div class="resume-name">Sarah Johnson</div>
+                        <div class="resume-title">Senior Product Manager</div>
+                    </div>
+                    <div class="resume-section">
+                        <h3>Experience</h3>
+                        <div class="resume-line"></div>
+                        <div class="resume-line short"></div>
+                        <div class="resume-line"></div>
+                    </div>
+                    <div class="resume-section">
+                        <h3>Education</h3>
+                        <div class="resume-line"></div>
+                        <div class="resume-line short"></div>
+                    </div>
+                    <div class="resume-section">
+                        <h3>Skills</h3>
+                        <div class="resume-line"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Everything You Need to Stand Out</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📑</div>
+                    <h3>15+ Professional Templates</h3>
+                    <p>Choose from diverse, ATS-friendly designs for every industry</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>Get instant ATS score, keyword suggestions, and optimization tips</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Easy Export & Import</h3>
+                    <p>Download as PDF/DOCX or import existing resume to enhance</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Choose Template</h3>
+                    <p>Pick a design that matches your industry from our library</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Add Your Information</h3>
+                    <p>Fill in your details or import an existing resume</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Download & Apply</h3>
+                    <p>Export your polished resume and start applying!</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Ready to Build Your Perfect Resume?</h2>
+            <p>Join thousands of job seekers who landed their dream jobs</p>
+            <button class="btn-cta-white" onclick="handleCreateResume()">Get Started Free</button>
+        </section>
+
+        <div class="demo-notice" id="demoNotice"></div>
+    </div>
+
+    <script>
+        // Hide landing page when React app loads
+        const rootElement = document.getElementById('root');
+        const landingPage = document.getElementById('landing-page');
+        
+        const observer = new MutationObserver((mutations) => {
+            if (rootElement.children.length > 0) {
+                landingPage.style.display = 'none';
+            } else {
+                landingPage.style.display = 'block';
+            }
+        });
+        
+        observer.observe(rootElement, { childList: true, subtree: true });
+        
+        // Navigation functions with demo notifications
+        function showNotification(message) {
+            const notice = document.getElementById('demoNotice');
+            notice.textContent = message;
+            notice.classList.add('show');
+            
+            setTimeout(() => {
+                notice.classList.remove('show');
+            }, 3000);
+        }
+
+        function handleSignIn() {
+            // Navigate to the React app (resume builder)
+            window.location.hash = '#/builder';
+            window.location.reload();
+        }
+
+        function handleGetStarted() {
+            // Navigate to the React app (resume builder)
+            window.location.hash = '#/builder';
+            window.location.reload();
+        }
+
+        function handleCreateResume() {
+            // Navigate to the React app (resume builder)
+            window.location.hash = '#/builder';
+            window.location.reload();
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Smooth scroll for internal navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+
+    <!-- PostHog Analytics -->
+    <script>
+        !(function (t, e) {
+            var o, n, p, r;
+            e.__SV ||
+                ((window.posthog = e),
+                (e._i = []),
+                (e.init = function (i, s, a) {
+                    function g(t, e) {
+                        var o = e.split(".");
+                        2 == o.length && ((t = t[o[0]]), (e = o[1])),
+                            (t[e] = function () {
+                                t.push(
+                                    [e].concat(
+                                        Array.prototype.slice.call(
+                                            arguments,
+                                            0,
+                                        ),
+                                    ),
+                                );
+                            });
+                    }
+                    ((p = t.createElement("script")).type =
+                        "text/javascript"),
+                        (p.crossOrigin = "anonymous"),
+                        (p.async = !0),
+                        (p.src =
+                            s.api_host.replace(
+                                ".i.posthog.com",
+                                "-assets.i.posthog.com",
+                            ) + "/static/array.js"),
+                        (r =
+                            t.getElementsByTagName(
+                                "script",
+                            )[0]).parentNode.insertBefore(p, r);
+                    var u = e;
+                    for (
+                        void 0 !== a ? (u = e[a] = []) : (a = "posthog"),
+                            u.people = u.people || [],
+                            u.toString = function (t) {
+                                var e = "posthog";
+                                return (
+                                    "posthog" !== a && (e += "." + a),
+                                    t || (e += " (stub)"),
+                                    e
+                                );
+                            },
+                            u.people.toString = function () {
+                                return u.toString(1) + ".people (stub)";
+                            },
+                            o =
+                                "init me ws ys ps bs capture je Di ks register register_once register_for_session unregister unregister_for_session Ps getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSurveysLoaded onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey canRenderSurveyAsync identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty Es $s createPersonProfile Is opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing Ss debug xs getPageViewId captureTraceFeedback captureTraceMetric".split(
+                                    " ",
+                                ),
+                            n = 0;
+                        n < o.length;
+                        n++
+                    )
+                        g(u, o[n]);
+                    e._i.push([i, s, a]);
+                }),
+                (e.__SV = 1));
+        })(document, window.posthog || []);
+        posthog.init("phc_yJW1VjHGGwmCbbrtczfqqNxgBDbhlhOWcdzcIJEOTFE", {
+            api_host: "https://us.i.posthog.com",
+            person_profiles: "identified_only",
+        });
+    </script>
+</body>
+</html>
         <!--
       This HTML file is a template.
       If you open it directly in the browser, you will see an empty page.
