@@ -518,46 +518,49 @@
     <!-- Landing Page Content (visible when root is empty) -->
     <div id="landing-page">
         <nav>
-            <div class="logo" onclick="scrollToTop()">
-                <div class="logo-icon">📄</div>
-                <div class="logo-text">
-                    <h1>Resume Builder Pro</h1>
-                    <p>AI-Powered</p>
+            <div class="nav-content">
+                <div class="logo" onclick="scrollToTop()">
+                    <div class="logo-icon">📄</div>
+                    <div class="logo-text">
+                        <h1>Resume Builder Pro</h1>
+                        <p>AI-Powered</p>
+                    </div>
                 </div>
-            </div>
-            <div class="nav-buttons">
-                <button class="btn-secondary" onclick="handleSignIn()">Sign In</button>
-                <button class="btn-primary" onclick="handleGetStarted()">Get Started Free</button>
+                <div class="nav-buttons">
+                    <button class="btn-secondary" onclick="handleSignIn()">Sign In</button>
+                    <button class="btn-primary" onclick="handleGetStarted()">Get Started Free</button>
+                </div>
             </div>
         </nav>
 
         <section class="hero">
-            <div class="hero-content">
-                <h2>Build Your <span class="highlight">Professional Resume</span> in Minutes</h2>
-                <p>Create an ATS-optimized resume with AI-powered assistance, choose from professional templates, and land your dream job faster</p>
-                <div class="cta-group">
-                    <button class="btn-cta" onclick="handleCreateResume()">Create My Resume Free →</button>
-                </div>
-                <div class="trust-badge">
-                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
-                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
-                    </svg>
-                    <span>No credit card required • Free forever</span>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="resume-mockup">
-                    <div class="resume-header">
-                        <div class="resume-name">Sarah Johnson</div>
-                        <div class="resume-title">Senior Product Manager</div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h2>Build Your <span class="highlight">Professional Resume</span> in Minutes</h2>
+                    <p>Create an ATS-optimized resume with AI-powered assistance, choose from professional templates, and land your dream job faster</p>
+                    <div class="cta-group">
+                        <button class="btn-cta" onclick="handleCreateResume()">Create My Resume Free →</button>
                     </div>
-                    <div class="resume-section">
-                        <h3>Experience</h3>
-                        <div class="resume-line"></div>
-                        <div class="resume-line short"></div>
-                        <div class="resume-line"></div>
+                    <div class="trust-badge">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span>No credit card required • Free forever</span>
                     </div>
-                    <div class="resume-section">
+                </div>
+                <div class="hero-visual">
+                    <div class="resume-mockup">
+                        <div class="resume-header">
+                            <div class="resume-name">Sarah Johnson</div>
+                            <div class="resume-title">Senior Product Manager</div>
+                        </div>
+                        <div class="resume-section">
+                            <h3>Experience</h3>
+                            <div class="resume-line"></div>
+                            <div class="resume-line short"></div>
+                            <div class="resume-line"></div>
+                        </div>
+                        <div class="resume-section">
                         <h3>Education</h3>
                         <div class="resume-line"></div>
                         <div class="resume-line short"></div>
