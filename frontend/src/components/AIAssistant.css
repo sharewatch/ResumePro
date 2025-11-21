@@ -63,9 +63,20 @@
   height: 100%;
 }
 
+.ai-tabs * {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+}
+
 .ai-tabs-list {
   width: 100%;
   margin-bottom: 1.5rem;
+}
+
+.ai-tabs-list button,
+.ai-tabs-list [role="tab"] {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
 }
 
 .ai-tab-content {
