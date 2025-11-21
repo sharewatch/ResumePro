@@ -118,11 +118,20 @@ const ResumeBuilder = () => {
           <div className="header-left">
             <Button 
               variant="ghost" 
-              onClick={() => setMainTab('edit')}
+              onClick={() => window.location.href = '/'}
               className="home-btn"
               title="Home"
+              style={{ padding: '0.5rem' }}
             >
-              <FileText className="header-icon" size={28} />
+              <img 
+                src="/recruitment_logo.jpg" 
+                alt="Home" 
+                style={{ 
+                  height: '40px', 
+                  width: 'auto',
+                  objectFit: 'contain'
+                }} 
+              />
             </Button>
             <div className="header-title-section">
               <h1 className="header-title">Resume Builder Pro</h1>
