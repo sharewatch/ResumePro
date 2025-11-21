@@ -128,12 +128,20 @@
         }
 
         .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 6rem 5% 8rem;
+            background: linear-gradient(180deg, #faf9ff 0%, #ffffff 100%);
+        }
+
+        .hero-container {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 4rem;
             align-items: center;
-            padding: 6rem 5% 8rem;
-            background: linear-gradient(180deg, #faf9ff 0%, #ffffff 100%);
+            width: 100%;
+            max-width: 1400px;
         }
 
         .hero-content {
