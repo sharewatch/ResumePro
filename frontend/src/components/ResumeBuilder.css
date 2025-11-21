@@ -151,6 +151,19 @@
   gap: 2rem;
 }
 
+/* Main Navigation - Centered */
+.main-navigation {
+  display: flex;
+  justify-content: center;
+  padding: 1rem 2rem 0;
+  background: transparent;
+}
+
+.main-navigation .main-tabs {
+  width: 100%;
+  max-width: 1400px;
+}
+
 /* Modern Tabs with Pastel Colors */
 .main-tabs {
   background: white;
