@@ -7,6 +7,7 @@
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
 }
 
+/* Force font on ALL elements including shadcn/ui components */
 .ai-assistant *,
 .ai-assistant button,
 .ai-assistant input,
@@ -14,9 +15,16 @@
 .ai-assistant h1,
 .ai-assistant h2,
 .ai-assistant h3,
+.ai-assistant h4,
 .ai-assistant p,
 .ai-assistant span,
-.ai-assistant div {
+.ai-assistant div,
+.ai-assistant label,
+.ai-assistant [role="tab"],
+.ai-assistant [role="tabpanel"],
+.ai-assistant [data-state],
+.ai-assistant [data-radix-tabs-trigger],
+.ai-assistant [data-radix-tabs-content] {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
 }
