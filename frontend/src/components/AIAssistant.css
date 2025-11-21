@@ -118,10 +118,13 @@
   margin-bottom: 0.75rem;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+  font-size: 0.9375rem !important;
+  line-height: 1.6 !important;
 }
 
 .jd-textarea::placeholder {
   font-family: inherit !important;
+  font-size: 0.9375rem !important;
 }
 
 .error-text {
