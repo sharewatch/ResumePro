@@ -1,0 +1,282 @@
+.linkedin-import {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+}
+
+.linkedin-import * {
+  font-family: inherit !important;
+}
+
+.import-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.linkedin-icon {
+  color: #0077b5;
+  margin: 0 auto 1rem;
+}
+
+.upload-icon {
+  color: #6366f1;
+  margin: 0 auto 1rem;
+}
+
+.import-header h2 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.import-header p {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+.import-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.method-card {
+  padding: 2rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.method-card:hover {
+  border-color: #6366f1;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.1);
+}
+
+.method-icon {
+  margin: 0 auto 1rem;
+  color: #6366f1;
+}
+
+.method-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.method-card p {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.method-button {
+  width: 100%;
+}
+
+.method-divider {
+  text-align: center;
+  position: relative;
+  margin: 1rem 0;
+}
+
+.method-divider::before,
+.method-divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 45%;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.method-divider::before {
+  left: 0;
+}
+
+.method-divider::after {
+  right: 0;
+}
+
+.method-divider span {
+  background: white;
+  padding: 0 1rem;
+  color: #9ca3af;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.oauth-card {
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.oauth-card h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.import-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+}
+
+.import-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  color: #374151;
+}
+
+.import-list svg {
+  color: #10b981;
+  flex-shrink: 0;
+}
+
+.oauth-button {
+  width: 100%;
+  background: #0077b5;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.oauth-button:hover {
+  background: #005885;
+}
+
+.oauth-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.upload-area {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.file-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  border: 2px dashed #d1d5db;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+  background: #f9fafb;
+}
+
+.upload-label:hover {
+  border-color: #6366f1;
+  background: #f3f4f6;
+}
+
+.upload-label svg {
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.upload-label h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.upload-label p {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.info-alert {
+  background: #eff6ff;
+  border-color: #3b82f6;
+  margin-bottom: 2rem;
+}
+
+.info-alert ol {
+  margin: 0.5rem 0 0 1.5rem;
+  color: #1e40af;
+}
+
+.info-alert li {
+  margin: 0.25rem 0;
+}
+
+.privacy-alert {
+  background: #f0fdf4;
+  border-color: #10b981;
+  margin-bottom: 1.5rem;
+}
+
+.error-alert {
+  margin-bottom: 2rem;
+}
+
+.success-alert {
+  background: #f0fdf4;
+  border-color: #10b981;
+  color: #065f46;
+  margin-bottom: 2rem;
+}
+
+.import-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.import-actions button {
+  min-width: 120px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .linkedin-import {
+    padding: 1rem;
+  }
+
+  .method-card {
+    padding: 1.5rem;
+  }
+
+  .upload-label {
+    padding: 2rem 1rem;
+  }
+}
