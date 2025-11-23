@@ -154,22 +154,68 @@ const resumeExamples = [
     description: 'Digital marketing expert with proven track record in growth',
     keywords: ['SEO', 'Content Marketing', 'Analytics', 'Campaign Management'],
     preview: {
-      name: 'Emily Rodriguez',
+      name: 'Siobhan Griffin',
       title: 'Digital Marketing Manager',
-      summary: 'Creative marketing professional with 6+ years driving growth through data-driven campaigns. Expertise in SEO, content marketing, and performance analytics.',
+      email: 'siobhan.griffin@email.com',
+      phone: '+353 (85) 123-4567',
+      location: 'Dublin, Ireland',
+      linkedin: 'linkedin.com/in/siobhangriffin',
+      summary: 'Creative marketing professional with 6+ years driving growth through data-driven campaigns. Expertise in SEO, content marketing, and performance analytics. Proven track record of increasing organic traffic by 150% and managing €500K annual marketing budgets.',
       experience: [
         {
           title: 'Marketing Manager',
-          company: 'Growth Inc',
+          company: 'Growth Digital Ltd',
+          location: 'Dublin, Ireland',
           period: '2020 - Present',
           highlights: [
-            'Increased organic traffic by 150% through SEO optimization',
-            'Managed $500K annual marketing budget',
-            'Led team of 8 marketing specialists'
+            'Increased organic traffic by 150% through comprehensive SEO strategy',
+            'Managed €500K annual marketing budget across digital channels',
+            'Led team of 8 marketing specialists across content, social, and paid ads',
+            'Implemented marketing automation increasing lead generation by 60%',
+            'Launched 15+ successful campaigns achieving average ROI of 300%'
+          ]
+        },
+        {
+          title: 'Digital Marketing Specialist',
+          company: 'Tech Innovators Ireland',
+          location: 'Cork, Ireland',
+          period: '2018 - 2020',
+          highlights: [
+            'Developed content strategy generating 100K monthly website visitors',
+            'Managed PPC campaigns with €200K budget, achieving 4:1 ROAS',
+            'Created email marketing campaigns with 25% average open rate',
+            'Analyzed campaign performance using Google Analytics and Tableau',
+            'Collaborated with sales team to create qualified lead pipeline'
+          ]
+        },
+        {
+          title: 'Marketing Coordinator',
+          company: 'Digital Solutions Co',
+          location: 'Galway, Ireland',
+          period: '2017 - 2018',
+          highlights: [
+            'Managed social media accounts growing followers by 200%',
+            'Created blog content and marketing materials for product launches',
+            'Coordinated events and webinars with 500+ attendees',
+            'Assisted in market research and competitive analysis'
           ]
         }
       ],
-      skills: ['SEO', 'Google Analytics', 'Content Strategy', 'Social Media', 'PPC', 'Email Marketing']
+      education: [
+        {
+          degree: 'MSc in Digital Marketing',
+          school: 'Dublin City University',
+          location: 'Dublin, Ireland',
+          year: '2017'
+        },
+        {
+          degree: 'BA in Business Studies',
+          school: 'University College Cork',
+          location: 'Cork, Ireland',
+          year: '2015'
+        }
+      ],
+      skills: ['SEO', 'Google Analytics', 'Content Strategy', 'Social Media Marketing', 'PPC', 'Email Marketing', 'HubSpot', 'WordPress', 'Adobe Creative Suite', 'Data Analysis']
     }
   },
   {
@@ -181,22 +227,68 @@ const resumeExamples = [
     description: 'Data scientist with expertise in machine learning and statistical analysis',
     keywords: ['Python', 'Machine Learning', 'SQL', 'Data Visualization'],
     preview: {
-      name: 'David Kim',
+      name: 'Dermot O\'Donovan',
       title: 'Senior Data Scientist',
-      summary: 'Data scientist with 7+ years applying machine learning to solve complex business problems. Specialized in predictive modeling and statistical analysis.',
+      email: 'dermot.odonovan@email.com',
+      phone: '+353 (86) 234-5678',
+      location: 'Dublin, Ireland',
+      linkedin: 'linkedin.com/in/dermotodonovan',
+      summary: 'Data scientist with 7+ years applying machine learning to solve complex business problems. Specialized in predictive modeling, statistical analysis, and turning data into actionable insights. Led projects improving prediction accuracy by 35% and delivering €2M in cost savings.',
       experience: [
         {
           title: 'Senior Data Scientist',
-          company: 'DataCorp',
+          company: 'DataTech Ireland',
+          location: 'Dublin, Ireland',
           period: '2019 - Present',
           highlights: [
-            'Built ML models improving prediction accuracy by 35%',
-            'Analyzed datasets with 10M+ records',
-            'Presented insights to C-level executives'
+            'Built ML models improving prediction accuracy by 35%, saving €2M annually',
+            'Analyzed datasets with 10M+ records using Python, SQL, and Spark',
+            'Presented insights and recommendations to C-level executives monthly',
+            'Led team of 4 data scientists on customer churn prediction project',
+            'Developed automated reporting dashboards using Tableau and PowerBI'
+          ]
+        },
+        {
+          title: 'Data Scientist',
+          company: 'Financial Analytics Ltd',
+          location: 'Dublin, Ireland',
+          period: '2017 - 2019',
+          highlights: [
+            'Created predictive models for fraud detection with 92% accuracy',
+            'Performed A/B testing analysis for product features',
+            'Built ETL pipelines processing 1M+ daily transactions',
+            'Collaborated with engineering team to deploy ML models to production',
+            'Conducted statistical analysis for business strategy initiatives'
+          ]
+        },
+        {
+          title: 'Junior Data Analyst',
+          company: 'Tech Solutions Ireland',
+          location: 'Cork, Ireland',
+          period: '2016 - 2017',
+          highlights: [
+            'Created SQL queries and reports for business stakeholders',
+            'Analyzed customer behavior data to identify trends',
+            'Built dashboards using Excel and Tableau',
+            'Supported senior data scientists with data cleaning and preparation'
           ]
         }
       ],
-      skills: ['Python', 'Machine Learning', 'SQL', 'TensorFlow', 'Tableau', 'Statistics']
+      education: [
+        {
+          degree: 'MSc in Data Science',
+          school: 'Trinity College Dublin',
+          location: 'Dublin, Ireland',
+          year: '2016'
+        },
+        {
+          degree: 'BSc in Mathematics & Statistics',
+          school: 'University College Dublin',
+          location: 'Dublin, Ireland',
+          year: '2014'
+        }
+      ],
+      skills: ['Python', 'Machine Learning', 'SQL', 'TensorFlow', 'Tableau', 'Statistics', 'R', 'Spark', 'AWS', 'PowerBI', 'Scikit-learn', 'Deep Learning']
     }
   },
   {
@@ -208,22 +300,68 @@ const resumeExamples = [
     description: 'Creative designer focused on user-centered design solutions',
     keywords: ['Figma', 'User Research', 'Prototyping', 'Design Systems'],
     preview: {
-      name: 'Jessica Taylor',
+      name: 'Orla Byrne',
       title: 'UX/UI Designer',
-      summary: 'User-centered designer with 5+ years creating intuitive digital experiences. Skilled in user research, prototyping, and design systems.',
+      email: 'orla.byrne@email.com',
+      phone: '+353 (87) 345-6789',
+      location: 'Dublin, Ireland',
+      linkedin: 'linkedin.com/in/orlabyrne',
+      summary: 'User-centered designer with 5+ years creating intuitive digital experiences. Skilled in user research, prototyping, and design systems. Increased user satisfaction by 45% through redesigns and conducted 50+ user research sessions to inform product decisions.',
       experience: [
         {
           title: 'UX/UI Designer',
-          company: 'Design Studio',
+          company: 'Design Studio Dublin',
+          location: 'Dublin, Ireland',
           period: '2020 - Present',
           highlights: [
-            'Redesigned mobile app increasing user satisfaction by 45%',
-            'Created design system used across 10+ products',
-            'Conducted 50+ user research sessions'
+            'Redesigned mobile app increasing user satisfaction score from 3.2 to 4.6',
+            'Created comprehensive design system used across 10+ products',
+            'Conducted 50+ user research sessions including interviews and usability tests',
+            'Led design sprints with cross-functional teams',
+            'Delivered 30+ high-fidelity prototypes using Figma and Adobe XD'
+          ]
+        },
+        {
+          title: 'Product Designer',
+          company: 'Tech Startup Ireland',
+          location: 'Cork, Ireland',
+          period: '2019 - 2020',
+          highlights: [
+            'Designed user interfaces for web and mobile applications',
+            'Created wireframes, mockups, and interactive prototypes',
+            'Collaborated with developers to ensure design implementation accuracy',
+            'Conducted competitive analysis and user testing sessions',
+            'Maintained design documentation and style guides'
+          ]
+        },
+        {
+          title: 'Junior Designer',
+          company: 'Creative Agency',
+          location: 'Galway, Ireland',
+          period: '2018 - 2019',
+          highlights: [
+            'Designed marketing materials and website layouts for clients',
+            'Created brand identities including logos and color schemes',
+            'Assisted senior designers with client projects',
+            'Learned Figma, Sketch, and Adobe Creative Suite'
           ]
         }
       ],
-      skills: ['Figma', 'User Research', 'Prototyping', 'Design Systems', 'Adobe XD', 'Wireframing']
+      education: [
+        {
+          degree: 'MA in Interaction Design',
+          school: 'National College of Art and Design',
+          location: 'Dublin, Ireland',
+          year: '2018'
+        },
+        {
+          degree: 'BA in Visual Communications',
+          school: 'Technological University Dublin',
+          location: 'Dublin, Ireland',
+          year: '2016'
+        }
+      ],
+      skills: ['Figma', 'User Research', 'Prototyping', 'Design Systems', 'Adobe XD', 'Wireframing', 'Sketch', 'InVision', 'Usability Testing', 'Information Architecture']
     }
   },
   {
