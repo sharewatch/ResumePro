@@ -373,22 +373,68 @@ const resumeExamples = [
     description: 'Detail-oriented analyst with strong financial modeling skills',
     keywords: ['Excel', 'Financial Modeling', 'Forecasting', 'Reporting'],
     preview: {
-      name: 'Andrew Martinez',
+      name: 'Brian Hanrahan',
       title: 'Financial Analyst',
-      summary: 'Detail-oriented financial analyst with 3+ years experience in financial modeling and forecasting. Strong Excel skills and analytical mindset.',
+      email: 'brian.hanrahan@email.com',
+      phone: '+353 (88) 456-7890',
+      location: 'Dublin, Ireland',
+      linkedin: 'linkedin.com/in/brianhanrahan',
+      summary: 'Detail-oriented financial analyst with 3+ years experience in financial modeling and forecasting. Strong Excel and analytical skills with proven ability to improve forecasting accuracy by 25% and support €50M+ project decisions.',
       experience: [
         {
           title: 'Financial Analyst',
-          company: 'Finance Corp',
+          company: 'Finance Solutions Ltd',
+          location: 'Dublin, Ireland',
           period: '2021 - Present',
           highlights: [
-            'Created financial models for $50M+ projects',
-            'Improved forecasting accuracy by 25%',
-            'Generated monthly reports for senior management'
+            'Created financial models for €50M+ capital investment projects',
+            'Improved forecasting accuracy by 25% through enhanced methodologies',
+            'Generated monthly financial reports for senior management review',
+            'Analyzed variance between actual and budgeted performance',
+            'Supported M&A due diligence for 3 acquisition targets'
+          ]
+        },
+        {
+          title: 'Junior Financial Analyst',
+          company: 'Corporate Finance Ireland',
+          location: 'Dublin, Ireland',
+          period: '2020 - 2021',
+          highlights: [
+            'Prepared financial statements and management reports',
+            'Built Excel models for budget planning and analysis',
+            'Conducted market research and competitor analysis',
+            'Assisted with quarterly financial close process',
+            'Maintained financial databases and reporting systems'
+          ]
+        },
+        {
+          title: 'Finance Intern',
+          company: 'Investment Bank Dublin',
+          location: 'Dublin, Ireland',
+          period: '2019 - 2020',
+          highlights: [
+            'Supported analysts with data gathering and analysis',
+            'Created PowerPoint presentations for client meetings',
+            'Learned financial modeling and valuation techniques',
+            'Participated in team meetings and client calls'
           ]
         }
       ],
-      skills: ['Excel', 'Financial Modeling', 'Forecasting', 'PowerPoint', 'SQL', 'Python']
+      education: [
+        {
+          degree: 'MSc in Finance',
+          school: 'University College Dublin',
+          location: 'Dublin, Ireland',
+          year: '2020'
+        },
+        {
+          degree: 'BCom in Accounting & Finance',
+          school: 'Dublin City University',
+          location: 'Dublin, Ireland',
+          year: '2018'
+        }
+      ],
+      skills: ['Excel', 'Financial Modeling', 'Forecasting', 'PowerPoint', 'SQL', 'Python', 'Bloomberg Terminal', 'Financial Analysis', 'Valuation', 'Data Analysis']
     }
   },
   {
@@ -400,22 +446,68 @@ const resumeExamples = [
     description: 'Strategic HR leader with expertise in talent acquisition',
     keywords: ['Recruitment', 'Employee Relations', 'HRIS', 'Performance Management'],
     preview: {
-      name: 'Lisa Anderson',
+      name: 'Roisin McDonogh',
       title: 'HR Manager',
-      summary: 'Strategic HR leader with 8+ years building high-performing teams. Expert in recruitment, employee relations, and organizational development.',
+      email: 'roisin.mcdonogh@email.com',
+      phone: '+353 (89) 567-8901',
+      location: 'Cork, Ireland',
+      linkedin: 'linkedin.com/in/roisinmcdonogh',
+      summary: 'Strategic HR leader with 8+ years building high-performing teams. Expert in recruitment, employee relations, and organizational development. Reduced time-to-hire by 40%, managed recruitment for 100+ positions annually, and led successful HRIS implementation.',
       experience: [
         {
           title: 'HR Manager',
-          company: 'Tech Company',
+          company: 'Tech Company Ireland',
+          location: 'Cork, Ireland',
           period: '2019 - Present',
           highlights: [
-            'Reduced time-to-hire by 40%',
-            'Managed recruitment for 100+ positions annually',
-            'Implemented new HRIS system'
+            'Reduced time-to-hire by 40% through process optimization',
+            'Managed recruitment for 100+ positions across all levels',
+            'Implemented new HRIS system (Workday) for 500+ employees',
+            'Led employee engagement initiatives improving satisfaction by 30%',
+            'Developed training programs attended by 200+ staff members'
+          ]
+        },
+        {
+          title: 'Senior HR Specialist',
+          company: 'Manufacturing Corp',
+          location: 'Limerick, Ireland',
+          period: '2017 - 2019',
+          highlights: [
+            'Recruited 50+ positions including technical and management roles',
+            'Managed employee relations cases and conflict resolution',
+            'Conducted performance reviews for 100+ employees',
+            'Implemented succession planning for key positions',
+            'Ensured compliance with Irish employment law'
+          ]
+        },
+        {
+          title: 'HR Coordinator',
+          company: 'Retail Solutions Ltd',
+          location: 'Galway, Ireland',
+          period: '2015 - 2017',
+          highlights: [
+            'Coordinated recruitment process from job posting to offer',
+            'Managed onboarding for 30+ new hires quarterly',
+            'Maintained HR records and employee files',
+            'Assisted with payroll processing and benefits administration'
           ]
         }
       ],
-      skills: ['Recruitment', 'Employee Relations', 'HRIS', 'Performance Management', 'Training', 'Compliance']
+      education: [
+        {
+          degree: 'MSc in Human Resource Management',
+          school: 'University of Limerick',
+          location: 'Limerick, Ireland',
+          year: '2015'
+        },
+        {
+          degree: 'BA in Business & Management',
+          school: 'National University of Ireland Galway',
+          location: 'Galway, Ireland',
+          year: '2013'
+        }
+      ],
+      skills: ['Recruitment', 'Employee Relations', 'HRIS', 'Performance Management', 'Training & Development', 'Employment Law', 'Workday', 'Talent Acquisition', 'Change Management', 'Compensation']
     }
   },
   {
@@ -427,22 +519,62 @@ const resumeExamples = [
     description: 'Top-performing sales professional with consistent quota achievement',
     keywords: ['B2B Sales', 'Salesforce', 'Negotiation', 'Account Management'],
     preview: {
-      name: 'Robert Williams',
+      name: 'Clem Ryan',
       title: 'Sales Executive',
-      summary: 'Top-performing sales executive with 6+ years consistently exceeding quota. Expert in B2B sales, negotiation, and account management.',
+      email: 'clem.ryan@email.com',
+      phone: '+353 (86) 678-9012',
+      location: 'Dublin, Ireland',
+      linkedin: 'linkedin.com/in/clemryan',
+      summary: 'Top-performing sales executive with 6+ years consistently exceeding quota. Expert in B2B sales, negotiation, and account management. Exceeded quota by 150% for 3 consecutive years, closed deals worth €5M+ annually, and managed portfolio of 50+ enterprise clients.',
       experience: [
         {
           title: 'Sales Executive',
-          company: 'Sales Corp',
+          company: 'SaaS Solutions Ireland',
+          location: 'Dublin, Ireland',
           period: '2020 - Present',
           highlights: [
-            'Exceeded quota by 150% for 3 consecutive years',
-            'Closed deals worth $5M+ annually',
-            'Managed portfolio of 50+ enterprise clients'
+            'Exceeded quarterly quota by average of 150% for 12 consecutive quarters',
+            'Closed deals worth €5M+ in annual recurring revenue',
+            'Managed portfolio of 50+ enterprise clients across Ireland and UK',
+            'Achieved 95% client retention rate through relationship management',
+            'Mentored 3 junior sales representatives'
+          ]
+        },
+        {
+          title: 'Account Executive',
+          company: 'Software Company Ltd',
+          location: 'Cork, Ireland',
+          period: '2018 - 2020',
+          highlights: [
+            'Generated €2M in new business revenue over 2 years',
+            'Built pipeline of 100+ qualified opportunities',
+            'Conducted 200+ product demonstrations and presentations',
+            'Negotiated contracts with companies ranging from €50K to €500K',
+            'Collaborated with marketing on lead generation campaigns'
+          ]
+        },
+        {
+          title: 'Business Development Representative',
+          company: 'Tech Startup Dublin',
+          location: 'Dublin, Ireland',
+          period: '2017 - 2018',
+          highlights: [
+            'Generated 50+ qualified leads monthly through cold calling',
+            'Scheduled 100+ discovery meetings for account executives',
+            'Maintained CRM database with 500+ prospects',
+            'Achieved 120% of lead generation target'
           ]
         }
       ],
-      skills: ['B2B Sales', 'Salesforce', 'Negotiation', 'Account Management', 'Pipeline Management', 'CRM']
+      education: [
+        {
+          degree: 'BSc in Business & Marketing',
+          school: 'Trinity College Dublin',
+          location: 'Dublin, Ireland',
+          year: '2017'
+        }
+      ],
+      skills: ['B2B Sales', 'Salesforce', 'Negotiation', 'Account Management', 'Pipeline Management', 'CRM', 'Cold Calling', 'Presentation Skills', 'Contract Negotiation', 'Sales Strategy']
     }
   },
   {
@@ -454,22 +586,74 @@ const resumeExamples = [
     description: 'PMP-certified project manager with experience in complex initiatives',
     keywords: ['PMP', 'Scrum', 'Risk Management', 'Budget Planning'],
     preview: {
-      name: 'Jennifer Brown',
+      name: 'Cliodhna Batt',
       title: 'Senior Project Manager',
-      summary: 'PMP-certified project manager with 9+ years leading complex, cross-functional initiatives. Proven ability to deliver projects on time and under budget.',
+      email: 'cliodhna.batt@email.com',
+      phone: '+353 (87) 789-0123',
+      location: 'Dublin, Ireland',
+      linkedin: 'linkedin.com/in/cliodhna.batt',
+      summary: 'PMP-certified project manager with 9+ years leading complex, cross-functional initiatives. Proven ability to deliver projects on time and under budget. Led 20+ projects with budgets up to €3M, achieved 95% on-time delivery rate, and managed teams of 30+ across multiple locations.',
       experience: [
         {
           title: 'Senior Project Manager',
-          company: 'Global Tech',
+          company: 'Global Tech Ireland',
+          location: 'Dublin, Ireland',
           period: '2018 - Present',
           highlights: [
-            'Led 20+ projects with budgets up to $3M',
-            'Achieved 95% on-time delivery rate',
-            'Managed teams of 30+ across multiple locations'
+            'Led 20+ projects with budgets ranging from €500K to €3M',
+            'Achieved 95% on-time project delivery rate across portfolio',
+            'Managed cross-functional teams of 30+ across Ireland, UK, and US',
+            'Implemented agile methodologies reducing delivery time by 25%',
+            'Mentored 5 junior project managers on best practices'
+          ]
+        },
+        {
+          title: 'Project Manager',
+          company: 'Consulting Firm Ltd',
+          location: 'Cork, Ireland',
+          period: '2016 - 2018',
+          highlights: [
+            'Delivered 10+ client projects in financial services sector',
+            'Managed project budgets up to €1M',
+            'Coordinated with stakeholders across multiple organizations',
+            'Created detailed project plans, schedules, and status reports',
+            'Identified and mitigated project risks proactively'
+          ]
+        },
+        {
+          title: 'Project Coordinator',
+          company: 'Software Development Co',
+          location: 'Galway, Ireland',
+          period: '2014 - 2016',
+          highlights: [
+            'Supported senior PMs on software development projects',
+            'Organized project meetings and maintained documentation',
+            'Tracked project milestones and deliverables',
+            'Coordinated with development teams on sprint planning'
           ]
         }
       ],
-      skills: ['PMP', 'Scrum', 'Risk Management', 'Budget Planning', 'Agile', 'Stakeholder Management']
+      education: [
+        {
+          degree: 'PMP Certification',
+          school: 'Project Management Institute',
+          location: 'Remote',
+          year: '2017'
+        },
+        {
+          degree: 'MSc in Project Management',
+          school: 'Dublin City University',
+          location: 'Dublin, Ireland',
+          year: '2014'
+        },
+        {
+          degree: 'BEng in Computer Engineering',
+          school: 'University College Cork',
+          location: 'Cork, Ireland',
+          year: '2012'
+        }
+      ],
+      skills: ['PMP', 'Scrum', 'Risk Management', 'Budget Planning', 'Agile', 'Stakeholder Management', 'JIRA', 'Microsoft Project', 'Team Leadership', 'Strategic Planning']
     }
   },
   {
@@ -481,22 +665,62 @@ const resumeExamples = [
     description: 'Creative writer with strong storytelling and SEO skills',
     keywords: ['Content Writing', 'SEO', 'Blogging', 'Copywriting'],
     preview: {
-      name: 'Alexandra Green',
+      name: 'Jane Brierley',
       title: 'Content Writer',
-      summary: 'Creative content writer with 3+ years crafting engaging stories. Skilled in SEO, blogging, and copywriting across multiple industries.',
+      email: 'jane.brierley@email.com',
+      phone: '+353 (85) 890-1234',
+      location: 'Galway, Ireland',
+      linkedin: 'linkedin.com/in/janebrierley',
+      summary: 'Creative content writer with 3+ years crafting engaging stories. Skilled in SEO, blogging, and copywriting across multiple industries. Published 200+ articles generating 500K+ monthly views, improved organic traffic by 120%, and created content for 20+ clients.',
       experience: [
         {
           title: 'Content Writer',
-          company: 'Content Agency',
+          company: 'Content Agency Ireland',
+          location: 'Galway, Ireland',
           period: '2021 - Present',
           highlights: [
-            'Published 200+ articles generating 500K+ monthly views',
-            'Improved organic traffic by 120% through SEO optimization',
-            'Created content for 20+ clients across various industries'
+            'Published 200+ articles generating 500K+ monthly page views',
+            'Improved organic traffic by 120% through SEO-optimized content',
+            'Created content for 20+ clients across tech, finance, and healthcare',
+            'Developed content calendars and editorial strategies',
+            'Managed WordPress websites and published content directly'
+          ]
+        },
+        {
+          title: 'Junior Content Writer',
+          company: 'Digital Marketing Co',
+          location: 'Limerick, Ireland',
+          period: '2020 - 2021',
+          highlights: [
+            'Wrote blog posts, website copy, and social media content',
+            'Conducted keyword research for SEO optimization',
+            'Edited and proofread content from other writers',
+            'Collaborated with designers on visual content',
+            'Managed email newsletters with 10K+ subscribers'
+          ]
+        },
+        {
+          title: 'Freelance Writer',
+          company: 'Self-Employed',
+          location: 'Galway, Ireland',
+          period: '2019 - 2020',
+          highlights: [
+            'Wrote articles for various blogs and online publications',
+            'Built portfolio of 50+ published pieces',
+            'Learned SEO best practices and content marketing',
+            'Managed client relationships and project deadlines'
           ]
         }
       ],
-      skills: ['Content Writing', 'SEO', 'Blogging', 'Copywriting', 'WordPress', 'Social Media']
+      education: [
+        {
+          degree: 'BA in English Literature & Creative Writing',
+          school: 'National University of Ireland Galway',
+          location: 'Galway, Ireland',
+          year: '2019'
+        }
+      ],
+      skills: ['Content Writing', 'SEO', 'Blogging', 'Copywriting', 'WordPress', 'Social Media', 'Editing', 'Proofreading', 'Google Analytics', 'Content Strategy']
     }
   }
 ];
