@@ -223,57 +223,6 @@
   box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3) !important;
 }
 
-/* Pastel Color System for Main Tabs */
-/* 1. Edit Content - Pink */
-.main-tabs [role="tab"]:nth-child(1)[data-state="active"],
-.main-tabs button[data-state="active"]:nth-child(1) {
-  background: linear-gradient(135deg, #ffd1dc 0%, #ffb6c1 100%) !important;
-  border-color: #ffb6c1 !important;
-  color: #8b4555 !important;
-  font-weight: 600 !important;
-  box-shadow: 0 4px 8px rgba(255, 182, 193, 0.3) !important;
-}
-
-/* 2. Customise - Lavender */
-.main-tabs [role="tab"]:nth-child(2)[data-state="active"],
-.main-tabs button[data-state="active"]:nth-child(2) {
-  background: linear-gradient(135deg, #e0bbff 0%, #d4a5ff 100%) !important;
-  border-color: #d4a5ff !important;
-  color: #6b3d99 !important;
-  font-weight: 600 !important;
-  box-shadow: 0 4px 8px rgba(212, 165, 255, 0.3) !important;
-}
-
-/* 3. Preview - Sky Blue */
-.main-tabs [role="tab"]:nth-child(3)[data-state="active"],
-.main-tabs button[data-state="active"]:nth-child(3) {
-  background: linear-gradient(135deg, #b3e5fc 0%, #81d4fa 100%) !important;
-  border-color: #81d4fa !important;
-  color: #01579b !important;
-  font-weight: 600 !important;
-  box-shadow: 0 4px 8px rgba(129, 212, 250, 0.3) !important;
-}
-
-/* 4. Score & Analytics - Green */
-.main-tabs [role="tab"]:nth-child(4)[data-state="active"],
-.main-tabs button[data-state="active"]:nth-child(4) {
-  background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%) !important;
-  border-color: #a5d6a7 !important;
-  color: #2e7d32 !important;
-  font-weight: 600 !important;
-  box-shadow: 0 4px 8px rgba(165, 214, 167, 0.3) !important;
-}
-
-/* 5. Cover Letter - Yellow */
-.main-tabs [role="tab"]:nth-child(5)[data-state="active"],
-.main-tabs button[data-state="active"]:nth-child(5) {
-  background: linear-gradient(135deg, #fff9c4 0%, #fff59d 100%) !important;
-  border-color: #fff59d !important;
-  color: #f57f17 !important;
-  font-weight: 600 !important;
-  box-shadow: 0 4px 8px rgba(255, 245, 157, 0.3) !important;
-}
-
 .tab-content {
   padding: 2rem;
   animation: fadeInUp 0.3s ease-out;
