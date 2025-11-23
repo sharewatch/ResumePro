@@ -408,6 +408,85 @@ const ResumeExamples = ({ onUseTemplate }) => {
           <p>Try adjusting your search or filters</p>
         </div>
       )}
+
+      {/* Preview Modal */}
+      {previewExample && (
+        <div className="preview-modal-overlay" onClick={() => setPreviewExample(null)}>
+          <div className="preview-modal" onClick={(e) => e.stopPropagation()}>
+            <button className="close-modal" onClick={() => setPreviewExample(null)}>
+              <X size={24} />
+            </button>
+
+            <div className="preview-content">
+              <div className="preview-header">
+                <div className="preview-badges">
+                  <Badge variant="secondary">{previewExample.level}</Badge>
+                  <Badge variant="outline">{previewExample.category}</Badge>
+                </div>
+                <h2>{previewExample.title}</h2>
+                <p className="preview-description">{previewExample.description}</p>
+              </div>
+
+              <div className="preview-resume">
+                <div className="resume-preview-header">
+                  <h1>{previewExample.preview.name}</h1>
+                  <h2>{previewExample.preview.title}</h2>
+                </div>
+
+                <div className="resume-preview-section">
+                  <h3>Professional Summary</h3>
+                  <p>{previewExample.preview.summary}</p>
+                </div>
+
+                <div className="resume-preview-section">
+                  <h3>Experience</h3>
+                  {previewExample.preview.experience.map((exp, idx) => (
+                    <div key={idx} className="experience-item">
+                      <div className="exp-header">
+                        <strong>{exp.title}</strong>
+                        <span>{exp.period}</span>
+                      </div>
+                      <div className="exp-company">{exp.company}</div>
+                      <ul className="exp-highlights">
+                        {exp.highlights.map((highlight, hIdx) => (
+                          <li key={hIdx}>{highlight}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="resume-preview-section">
+                  <h3>Skills</h3>
+                  <div className="skills-list">
+                    {previewExample.preview.skills.map((skill, idx) => (
+                      <span key={idx} className="skill-tag">{skill}</span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <div className="preview-actions">
+                <Button 
+                  variant="outline"
+                  onClick={() => setPreviewExample(null)}
+                >
+                  Close
+                </Button>
+                <Button 
+                  onClick={() => {
+                    onUseTemplate && onUseTemplate(previewExample);
+                    setPreviewExample(null);
+                  }}
+                >
+                  <Download size={16} />
+                  Use This Template
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };
