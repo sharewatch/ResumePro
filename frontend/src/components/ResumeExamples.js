@@ -476,6 +476,14 @@ const ResumeExamples = ({ onUseTemplate }) => {
                 <div className="resume-preview-header">
                   <h1>{previewExample.preview.name}</h1>
                   <h2>{previewExample.preview.title}</h2>
+                  {previewExample.preview.email && (
+                    <div className="contact-info">
+                      <span>{previewExample.preview.email}</span>
+                      {previewExample.preview.phone && <span> • {previewExample.preview.phone}</span>}
+                      {previewExample.preview.location && <span> • {previewExample.preview.location}</span>}
+                      {previewExample.preview.linkedin && <span> • {previewExample.preview.linkedin}</span>}
+                    </div>
+                  )}
                 </div>
 
                 <div className="resume-preview-section">
@@ -491,7 +499,10 @@ const ResumeExamples = ({ onUseTemplate }) => {
                         <strong>{exp.title}</strong>
                         <span>{exp.period}</span>
                       </div>
-                      <div className="exp-company">{exp.company}</div>
+                      <div className="exp-company">
+                        {exp.company}
+                        {exp.location && <span> • {exp.location}</span>}
+                      </div>
                       <ul className="exp-highlights">
                         {exp.highlights.map((highlight, hIdx) => (
                           <li key={hIdx}>{highlight}</li>
@@ -500,6 +511,24 @@ const ResumeExamples = ({ onUseTemplate }) => {
                     </div>
                   ))}
                 </div>
+
+                {previewExample.preview.education && (
+                  <div className="resume-preview-section">
+                    <h3>Education</h3>
+                    {previewExample.preview.education.map((edu, idx) => (
+                      <div key={idx} className="education-item">
+                        <div className="edu-header">
+                          <strong>{edu.degree}</strong>
+                          <span>{edu.year}</span>
+                        </div>
+                        <div className="edu-school">
+                          {edu.school}
+                          {edu.location && <span> • {edu.location}</span>}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
 
                 <div className="resume-preview-section">
                   <h3>Skills</h3>
