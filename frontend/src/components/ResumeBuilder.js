@@ -156,25 +156,21 @@ const ResumeBuilder = () => {
               <Save size={16} />
               {saveStatus === 'saved' ? 'Saved!' : saveStatus === 'imported' ? 'Imported!' : saveStatus === 'error' ? 'Error' : 'Save'}
             </Button>
-            {(mainTab === 'edit' || mainTab === 'preview') && (
-              <>
-                <Button 
-                  variant="outline"
-                  onClick={() => setShowAIPanel(!showAIPanel)}
-                  className={showAIPanel ? 'ai-btn active' : 'ai-btn'}
-                >
-                  <Sparkles size={16} />
-                  AI Assistant
-                </Button>
-                <Button 
-                  onClick={handleExport}
-                  className="export-btn"
-                >
-                  <Download size={16} />
-                  Export
-                </Button>
-              </>
-            )}
+            <Button 
+              variant="outline"
+              onClick={() => setShowAIPanel(!showAIPanel)}
+              className={showAIPanel ? 'ai-btn active' : 'ai-btn'}
+            >
+              <Sparkles size={16} />
+              AI Assistant
+            </Button>
+            <Button 
+              onClick={handleExport}
+              className="export-btn"
+            >
+              <Download size={16} />
+              Export
+            </Button>
           </div>
         </div>
       </header>
