@@ -17,20 +17,65 @@ const resumeExamples = [
     preview: {
       name: 'Sarah Johnson',
       title: 'Senior Product Manager',
-      summary: 'Results-driven product manager with 8+ years of experience leading cross-functional teams to deliver innovative solutions. Proven track record of increasing user engagement by 40% and revenue by $2M annually.',
+      email: 'sarah.johnson@email.com',
+      phone: '+1 (555) 123-4567',
+      location: 'San Francisco, CA',
+      linkedin: 'linkedin.com/in/sarahjohnson',
+      summary: 'Results-driven product manager with 8+ years of experience leading cross-functional teams to deliver innovative solutions. Proven track record of increasing user engagement by 40% and revenue by $2M annually. Expert in agile methodologies, product strategy, and stakeholder management.',
       experience: [
         {
           title: 'Senior Product Manager',
           company: 'Tech Corp',
+          location: 'San Francisco, CA',
           period: '2020 - Present',
           highlights: [
-            'Led product strategy for flagship product serving 5M+ users',
-            'Increased user engagement by 40% through data-driven features',
-            'Managed cross-functional team of 15 engineers and designers'
+            'Led product strategy for flagship product serving 5M+ users, resulting in 40% increase in user engagement',
+            'Managed cross-functional team of 15 engineers, designers, and data analysts',
+            'Drove $2M in annual recurring revenue through new feature launches',
+            'Implemented OKR framework improving team alignment and delivery speed by 30%',
+            'Conducted user research with 200+ customers to inform product roadmap'
+          ]
+        },
+        {
+          title: 'Product Manager',
+          company: 'StartupXYZ',
+          location: 'San Francisco, CA',
+          period: '2018 - 2020',
+          highlights: [
+            'Launched 3 major features increasing customer retention by 25%',
+            'Collaborated with engineering team of 10 to deliver products on time',
+            'Analyzed user data to identify opportunities, driving 15% revenue growth',
+            'Facilitated sprint planning and retrospectives for agile team'
+          ]
+        },
+        {
+          title: 'Associate Product Manager',
+          company: 'Enterprise Solutions Inc',
+          location: 'Palo Alto, CA',
+          period: '2016 - 2018',
+          highlights: [
+            'Supported senior PM in managing B2B SaaS product with 500+ enterprise clients',
+            'Created product documentation and user guides',
+            'Gathered requirements from stakeholders and translated into user stories',
+            'Monitored key metrics and prepared monthly reports for leadership'
           ]
         }
       ],
-      skills: ['Product Strategy', 'Agile/Scrum', 'User Research', 'Data Analysis', 'Stakeholder Management']
+      education: [
+        {
+          degree: 'MBA, Business Administration',
+          school: 'Stanford Graduate School of Business',
+          location: 'Stanford, CA',
+          year: '2016'
+        },
+        {
+          degree: 'BS in Computer Science',
+          school: 'University of California, Berkeley',
+          location: 'Berkeley, CA',
+          year: '2014'
+        }
+      ],
+      skills: ['Product Strategy', 'Agile/Scrum', 'User Research', 'Data Analysis', 'Stakeholder Management', 'Roadmap Planning', 'Jira', 'SQL', 'A/B Testing', 'Wireframing']
     }
   },
   {
