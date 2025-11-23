@@ -231,6 +231,39 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+  font-size: 0.875rem !important;
+  font-weight: 600 !important;
+  padding: 0.625rem 1rem !important;
+  border-radius: 8px !important;
+  transition: all 0.2s !important;
+}
+
+/* View Example button - Outline style */
+.example-actions button:first-child {
+  background: white !important;
+  color: #6366f1 !important;
+  border: 2px solid #6366f1 !important;
+}
+
+.example-actions button:first-child:hover {
+  background: #f3f4f6 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2) !important;
+}
+
+/* Use Template button - Primary gradient style */
+.example-actions button:last-child {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3) !important;
+}
+
+.example-actions button:last-child:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.4) !important;
 }
 
 /* Empty State */
