@@ -368,6 +368,20 @@
   font-size: 1.25rem;
   font-weight: 600;
   color: #6366f1;
+  margin-bottom: 0.75rem;
+}
+
+.contact-info {
+  font-size: 0.875rem;
+  color: #6b7280;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.contact-info span {
+  white-space: nowrap;
 }
 
 .resume-preview-section {
