@@ -802,9 +802,29 @@ const ResumeExamples = ({ onUseTemplate }) => {
         {filteredExamples.map(example => (
           <Card key={example.id} className="example-card">
             <div className="example-image-container">
-              <div className="example-image-placeholder">
-                <div className="example-preview-icon">
-                  <Eye size={32} />
+              <div className={`example-image-preview template-style-${(example.id % 5) + 1}`}>
+                <div className="preview-header">
+                  <div className="preview-name-bar"></div>
+                  <div className="preview-title-bar"></div>
+                  <div className="preview-contact-bar"></div>
+                </div>
+                <div className="preview-body">
+                  <div className="preview-section">
+                    <div className="preview-section-title"></div>
+                    <div className="preview-text-line"></div>
+                    <div className="preview-text-line short"></div>
+                    <div className="preview-text-line"></div>
+                  </div>
+                  <div className="preview-section">
+                    <div className="preview-section-title"></div>
+                    <div className="preview-text-line"></div>
+                    <div className="preview-text-line short"></div>
+                  </div>
+                  <div className="preview-section">
+                    <div className="preview-section-title"></div>
+                    <div className="preview-text-line"></div>
+                    <div className="preview-text-line short"></div>
+                  </div>
                 </div>
               </div>
               <div className="example-badges">
