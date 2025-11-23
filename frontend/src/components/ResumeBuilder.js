@@ -188,6 +188,10 @@ const ResumeBuilder = () => {
             <TabsTrigger value="preview">Preview</TabsTrigger>
             <TabsTrigger value="score">Score & Analytics</TabsTrigger>
             <TabsTrigger value="cover-letter">Cover Letter</TabsTrigger>
+            <TabsTrigger value="examples">
+              <BookOpen size={16} />
+              Resume Examples
+            </TabsTrigger>
           </TabsList>
         </Tabs>
       </div>
