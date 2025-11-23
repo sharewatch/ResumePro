@@ -10,6 +10,9 @@ const Textarea = React.forwardRef(({ className, ...props }, ref) => {
         className
       )}
       ref={ref}
+      spellCheck="true"
+      autoCorrect="on"
+      autoCapitalize="sentences"
       {...props} />
   );
 })
