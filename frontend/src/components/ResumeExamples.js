@@ -382,7 +382,7 @@ const ResumeExamples = ({ onUseTemplate }) => {
                 <Button 
                   variant="outline" 
                   size="sm"
-                  onClick={() => window.open(`/examples/${example.id}`, '_blank')}
+                  onClick={() => setPreviewExample(example)}
                 >
                   <Eye size={16} />
                   View Example
