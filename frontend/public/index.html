@@ -927,6 +927,28 @@
             window.location.reload();
         }
 
+        function handleCheckResume() {
+            // Navigate to the React app with import dialog open
+            window.location.hash = '#/builder';
+            window.location.reload();
+            // The import dialog will be triggered in the app
+        }
+
+        function toggleFAQ(button) {
+            const faqItem = button.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            
+            // Close all FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Open clicked item if it wasn't active
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
         function scrollToTop() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
