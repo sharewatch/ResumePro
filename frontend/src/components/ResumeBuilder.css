@@ -173,18 +173,20 @@
   animation: fadeInUp 0.4s ease-out;
 }
 
-/* Main Tabs List - Override shadcn styles */
+/* Main Tabs List - Override shadcn styles - CENTERED */
 .main-tabs [role="tablist"],
 .main-tabs .tabs-list {
   display: flex !important;
-  gap: 0.375rem !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
   padding: 0.75rem !important;
   background: var(--background-secondary) !important;
   border-bottom: 1px solid var(--border-color) !important;
   overflow-x: auto !important;
+  flex-wrap: wrap !important;
 }
 
-/* Main Tabs Triggers - Override shadcn styles */
+/* Main Tabs Triggers - Same Color for All */
 .main-tabs [role="tab"],
 .main-tabs .tabs-trigger,
 .main-tabs button[data-state] {
@@ -194,21 +196,31 @@
   padding: 0.625rem 1.25rem !important;
   font-size: 0.9375rem !important;
   font-weight: 500 !important;
-  color: var(--text-primary) !important;
+  color: #374151 !important;
   background: white !important;
-  border: 1.5px solid var(--border-color) !important;
+  border: 1.5px solid #e5e7eb !important;
   border-radius: var(--radius-md) !important;
   cursor: pointer !important;
-  transition: var(--transition) !important;
+  transition: all 0.2s ease !important;
   white-space: nowrap !important;
   position: relative !important;
 }
 
 .main-tabs [role="tab"]:hover,
 .main-tabs button[data-state]:hover {
-  border-color: var(--text-muted) !important;
+  border-color: #6366f1 !important;
   transform: translateY(-1px) !important;
-  box-shadow: var(--shadow-sm) !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.15) !important;
+}
+
+/* All Active Tabs - Same Color */
+.main-tabs [role="tab"][data-state="active"],
+.main-tabs button[data-state="active"] {
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%) !important;
+  border-color: #6366f1 !important;
+  color: white !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3) !important;
 }
 
 /* Pastel Color System for Main Tabs */
