@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Card } from './ui/card';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
-import { Search, Download, Eye, Filter } from 'lucide-react';
+import { Search, Download, Eye, Filter, X } from 'lucide-react';
 import './ResumeExamples.css';
 
 const resumeExamples = [
@@ -14,7 +14,24 @@ const resumeExamples = [
     industry: 'Technology',
     description: 'Results-driven product manager with 8+ years leading cross-functional teams',
     keywords: ['Agile', 'Product Strategy', 'Roadmap', 'Stakeholder Management'],
-    image: '/examples/product-manager.png'
+    preview: {
+      name: 'Sarah Johnson',
+      title: 'Senior Product Manager',
+      summary: 'Results-driven product manager with 8+ years of experience leading cross-functional teams to deliver innovative solutions. Proven track record of increasing user engagement by 40% and revenue by $2M annually.',
+      experience: [
+        {
+          title: 'Senior Product Manager',
+          company: 'Tech Corp',
+          period: '2020 - Present',
+          highlights: [
+            'Led product strategy for flagship product serving 5M+ users',
+            'Increased user engagement by 40% through data-driven features',
+            'Managed cross-functional team of 15 engineers and designers'
+          ]
+        }
+      ],
+      skills: ['Product Strategy', 'Agile/Scrum', 'User Research', 'Data Analysis', 'Stakeholder Management']
+    }
   },
   {
     id: 2,
@@ -24,7 +41,24 @@ const resumeExamples = [
     industry: 'Technology',
     description: 'Full-stack developer specializing in React and Node.js',
     keywords: ['JavaScript', 'React', 'Node.js', 'AWS'],
-    image: '/examples/software-engineer.png'
+    preview: {
+      name: 'Michael Chen',
+      title: 'Full-Stack Software Engineer',
+      summary: 'Passionate full-stack developer with 5+ years building scalable web applications. Expert in React, Node.js, and cloud infrastructure with a focus on clean code and user experience.',
+      experience: [
+        {
+          title: 'Senior Software Engineer',
+          company: 'StartupXYZ',
+          period: '2021 - Present',
+          highlights: [
+            'Built and deployed microservices handling 100K+ daily requests',
+            'Reduced page load time by 60% through optimization',
+            'Mentored 5 junior developers'
+          ]
+        }
+      ],
+      skills: ['React', 'Node.js', 'TypeScript', 'AWS', 'MongoDB', 'Docker']
+    }
   },
   {
     id: 3,
@@ -34,7 +68,24 @@ const resumeExamples = [
     industry: 'Marketing',
     description: 'Digital marketing expert with proven track record in growth',
     keywords: ['SEO', 'Content Marketing', 'Analytics', 'Campaign Management'],
-    image: '/examples/marketing-manager.png'
+    preview: {
+      name: 'Emily Rodriguez',
+      title: 'Digital Marketing Manager',
+      summary: 'Creative marketing professional with 6+ years driving growth through data-driven campaigns. Expertise in SEO, content marketing, and performance analytics.',
+      experience: [
+        {
+          title: 'Marketing Manager',
+          company: 'Growth Inc',
+          period: '2020 - Present',
+          highlights: [
+            'Increased organic traffic by 150% through SEO optimization',
+            'Managed $500K annual marketing budget',
+            'Led team of 8 marketing specialists'
+          ]
+        }
+      ],
+      skills: ['SEO', 'Google Analytics', 'Content Strategy', 'Social Media', 'PPC', 'Email Marketing']
+    }
   },
   {
     id: 4,
@@ -44,7 +95,24 @@ const resumeExamples = [
     industry: 'Technology',
     description: 'Data scientist with expertise in machine learning and statistical analysis',
     keywords: ['Python', 'Machine Learning', 'SQL', 'Data Visualization'],
-    image: '/examples/data-scientist.png'
+    preview: {
+      name: 'David Kim',
+      title: 'Senior Data Scientist',
+      summary: 'Data scientist with 7+ years applying machine learning to solve complex business problems. Specialized in predictive modeling and statistical analysis.',
+      experience: [
+        {
+          title: 'Senior Data Scientist',
+          company: 'DataCorp',
+          period: '2019 - Present',
+          highlights: [
+            'Built ML models improving prediction accuracy by 35%',
+            'Analyzed datasets with 10M+ records',
+            'Presented insights to C-level executives'
+          ]
+        }
+      ],
+      skills: ['Python', 'Machine Learning', 'SQL', 'TensorFlow', 'Tableau', 'Statistics']
+    }
   },
   {
     id: 5,
@@ -54,7 +122,24 @@ const resumeExamples = [
     industry: 'Design',
     description: 'Creative designer focused on user-centered design solutions',
     keywords: ['Figma', 'User Research', 'Prototyping', 'Design Systems'],
-    image: '/examples/ux-designer.png'
+    preview: {
+      name: 'Jessica Taylor',
+      title: 'UX/UI Designer',
+      summary: 'User-centered designer with 5+ years creating intuitive digital experiences. Skilled in user research, prototyping, and design systems.',
+      experience: [
+        {
+          title: 'UX/UI Designer',
+          company: 'Design Studio',
+          period: '2020 - Present',
+          highlights: [
+            'Redesigned mobile app increasing user satisfaction by 45%',
+            'Created design system used across 10+ products',
+            'Conducted 50+ user research sessions'
+          ]
+        }
+      ],
+      skills: ['Figma', 'User Research', 'Prototyping', 'Design Systems', 'Adobe XD', 'Wireframing']
+    }
   },
   {
     id: 6,
@@ -64,7 +149,24 @@ const resumeExamples = [
     industry: 'Finance',
     description: 'Detail-oriented analyst with strong financial modeling skills',
     keywords: ['Excel', 'Financial Modeling', 'Forecasting', 'Reporting'],
-    image: '/examples/financial-analyst.png'
+    preview: {
+      name: 'Andrew Martinez',
+      title: 'Financial Analyst',
+      summary: 'Detail-oriented financial analyst with 3+ years experience in financial modeling and forecasting. Strong Excel skills and analytical mindset.',
+      experience: [
+        {
+          title: 'Financial Analyst',
+          company: 'Finance Corp',
+          period: '2021 - Present',
+          highlights: [
+            'Created financial models for $50M+ projects',
+            'Improved forecasting accuracy by 25%',
+            'Generated monthly reports for senior management'
+          ]
+        }
+      ],
+      skills: ['Excel', 'Financial Modeling', 'Forecasting', 'PowerPoint', 'SQL', 'Python']
+    }
   },
   {
     id: 7,
@@ -74,7 +176,24 @@ const resumeExamples = [
     industry: 'HR',
     description: 'Strategic HR leader with expertise in talent acquisition',
     keywords: ['Recruitment', 'Employee Relations', 'HRIS', 'Performance Management'],
-    image: '/examples/hr-manager.png'
+    preview: {
+      name: 'Lisa Anderson',
+      title: 'HR Manager',
+      summary: 'Strategic HR leader with 8+ years building high-performing teams. Expert in recruitment, employee relations, and organizational development.',
+      experience: [
+        {
+          title: 'HR Manager',
+          company: 'Tech Company',
+          period: '2019 - Present',
+          highlights: [
+            'Reduced time-to-hire by 40%',
+            'Managed recruitment for 100+ positions annually',
+            'Implemented new HRIS system'
+          ]
+        }
+      ],
+      skills: ['Recruitment', 'Employee Relations', 'HRIS', 'Performance Management', 'Training', 'Compliance']
+    }
   },
   {
     id: 8,
@@ -84,7 +203,24 @@ const resumeExamples = [
     industry: 'Sales',
     description: 'Top-performing sales professional with consistent quota achievement',
     keywords: ['B2B Sales', 'Salesforce', 'Negotiation', 'Account Management'],
-    image: '/examples/sales-executive.png'
+    preview: {
+      name: 'Robert Williams',
+      title: 'Sales Executive',
+      summary: 'Top-performing sales executive with 6+ years consistently exceeding quota. Expert in B2B sales, negotiation, and account management.',
+      experience: [
+        {
+          title: 'Sales Executive',
+          company: 'Sales Corp',
+          period: '2020 - Present',
+          highlights: [
+            'Exceeded quota by 150% for 3 consecutive years',
+            'Closed deals worth $5M+ annually',
+            'Managed portfolio of 50+ enterprise clients'
+          ]
+        }
+      ],
+      skills: ['B2B Sales', 'Salesforce', 'Negotiation', 'Account Management', 'Pipeline Management', 'CRM']
+    }
   },
   {
     id: 9,
@@ -94,7 +230,24 @@ const resumeExamples = [
     industry: 'Technology',
     description: 'PMP-certified project manager with experience in complex initiatives',
     keywords: ['PMP', 'Scrum', 'Risk Management', 'Budget Planning'],
-    image: '/examples/project-manager.png'
+    preview: {
+      name: 'Jennifer Brown',
+      title: 'Senior Project Manager',
+      summary: 'PMP-certified project manager with 9+ years leading complex, cross-functional initiatives. Proven ability to deliver projects on time and under budget.',
+      experience: [
+        {
+          title: 'Senior Project Manager',
+          company: 'Global Tech',
+          period: '2018 - Present',
+          highlights: [
+            'Led 20+ projects with budgets up to $3M',
+            'Achieved 95% on-time delivery rate',
+            'Managed teams of 30+ across multiple locations'
+          ]
+        }
+      ],
+      skills: ['PMP', 'Scrum', 'Risk Management', 'Budget Planning', 'Agile', 'Stakeholder Management']
+    }
   },
   {
     id: 10,
@@ -104,7 +257,24 @@ const resumeExamples = [
     industry: 'Marketing',
     description: 'Creative writer with strong storytelling and SEO skills',
     keywords: ['Content Writing', 'SEO', 'Blogging', 'Copywriting'],
-    image: '/examples/content-writer.png'
+    preview: {
+      name: 'Alexandra Green',
+      title: 'Content Writer',
+      summary: 'Creative content writer with 3+ years crafting engaging stories. Skilled in SEO, blogging, and copywriting across multiple industries.',
+      experience: [
+        {
+          title: 'Content Writer',
+          company: 'Content Agency',
+          period: '2021 - Present',
+          highlights: [
+            'Published 200+ articles generating 500K+ monthly views',
+            'Improved organic traffic by 120% through SEO optimization',
+            'Created content for 20+ clients across various industries'
+          ]
+        }
+      ],
+      skills: ['Content Writing', 'SEO', 'Blogging', 'Copywriting', 'WordPress', 'Social Media']
+    }
   }
 ];
 
@@ -115,6 +285,7 @@ const ResumeExamples = ({ onUseTemplate }) => {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [selectedLevel, setSelectedLevel] = useState('All');
+  const [previewExample, setPreviewExample] = useState(null);
 
   const filteredExamples = resumeExamples.filter(example => {
     const matchesSearch = example.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
