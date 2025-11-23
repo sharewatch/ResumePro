@@ -89,20 +89,60 @@ const resumeExamples = [
     preview: {
       name: 'Michael Chen',
       title: 'Full-Stack Software Engineer',
-      summary: 'Passionate full-stack developer with 5+ years building scalable web applications. Expert in React, Node.js, and cloud infrastructure with a focus on clean code and user experience.',
+      email: 'michael.chen@email.com',
+      phone: '+1 (555) 234-5678',
+      location: 'Seattle, WA',
+      linkedin: 'linkedin.com/in/michaelchen',
+      summary: 'Passionate full-stack developer with 5+ years building scalable web applications. Expert in React, Node.js, and cloud infrastructure with a focus on clean code and user experience. Proven ability to deliver high-quality software that serves millions of users.',
       experience: [
         {
           title: 'Senior Software Engineer',
           company: 'StartupXYZ',
+          location: 'Seattle, WA',
           period: '2021 - Present',
           highlights: [
-            'Built and deployed microservices handling 100K+ daily requests',
-            'Reduced page load time by 60% through optimization',
-            'Mentored 5 junior developers'
+            'Built and deployed microservices architecture handling 100K+ daily requests with 99.9% uptime',
+            'Reduced page load time by 60% through code optimization and lazy loading',
+            'Led migration from monolith to microservices, improving deployment frequency by 10x',
+            'Mentored 5 junior developers through code reviews and pair programming sessions',
+            'Implemented CI/CD pipeline using GitHub Actions, reducing deployment time by 80%'
+          ]
+        },
+        {
+          title: 'Software Engineer',
+          company: 'Tech Solutions Inc',
+          location: 'Seattle, WA',
+          period: '2019 - 2021',
+          highlights: [
+            'Developed React components used across 15+ products serving 2M+ users',
+            'Built RESTful APIs using Node.js and Express, processing 50K requests/day',
+            'Implemented automated testing achieving 85% code coverage',
+            'Collaborated with designers to create pixel-perfect UI implementations',
+            'Optimized database queries reducing response time by 40%'
+          ]
+        },
+        {
+          title: 'Junior Developer',
+          company: 'Digital Agency',
+          location: 'Portland, OR',
+          period: '2018 - 2019',
+          highlights: [
+            'Built responsive websites for 20+ clients using React and CSS',
+            'Integrated third-party APIs including Stripe, SendGrid, and Google Maps',
+            'Fixed bugs and added features to existing codebases',
+            'Participated in daily standups and sprint planning meetings'
           ]
         }
       ],
-      skills: ['React', 'Node.js', 'TypeScript', 'AWS', 'MongoDB', 'Docker']
+      education: [
+        {
+          degree: 'BS in Computer Science',
+          school: 'University of Washington',
+          location: 'Seattle, WA',
+          year: '2018'
+        }
+      ],
+      skills: ['React', 'Node.js', 'TypeScript', 'JavaScript', 'AWS', 'MongoDB', 'PostgreSQL', 'Docker', 'Kubernetes', 'Git', 'REST APIs', 'GraphQL']
     }
   },
   {
