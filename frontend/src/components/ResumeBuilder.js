@@ -310,6 +310,14 @@ const ResumeBuilder = () => {
           />
         ) : mainTab === 'score' ? (
           <ResumeScore resumeData={resumeData} />
+        ) : mainTab === 'examples' ? (
+          <ResumeExamples 
+            onUseTemplate={(example) => {
+              // Could pre-fill data based on example
+              console.log('Using template:', example);
+              setMainTab('edit');
+            }}
+          />
         ) : (
           <TemplateCustomizer 
             customization={customization}
