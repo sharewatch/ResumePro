@@ -11,6 +11,9 @@ const Input = React.forwardRef(({ className, type, ...props }, ref) => {
         className
       )}
       ref={ref}
+      spellCheck="true"
+      autoCorrect="on"
+      autoCapitalize="sentences"
       {...props} />
   );
 })
