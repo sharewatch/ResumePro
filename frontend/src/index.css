@@ -1,4 +1,4 @@
-/* Modern Global Styles */
+/* Modern Global Styles with Pastel Design */
 
 :root {
   /* Custom Theme Colors */
@@ -47,6 +47,13 @@
   --input: 214.3 31.8% 91.4%;
   --ring: 221.2 83.2% 53.3%;
   --radius: 0.5rem;
+
+  /* Pastel Gradient Colors */
+  --gradient-purple-pink: linear-gradient(135deg, #e0c3fc 0%, #fbc2eb 100%);
+  --gradient-blue-purple: linear-gradient(135deg, #a8edea 0%, #d6b9ff 100%);
+  --gradient-peach-pink: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  --gradient-mint-blue: linear-gradient(135deg, #c1f7dc 0%, #b2e9f8 100%);
+  --gradient-lavender: linear-gradient(135deg, #e6dee9 0%, #d4c5f9 100%);
 }
 
 * {
