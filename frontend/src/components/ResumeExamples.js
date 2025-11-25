@@ -802,28 +802,47 @@ const ResumeExamples = ({ onUseTemplate }) => {
         {filteredExamples.map(example => (
           <Card key={example.id} className="example-card">
             <div className="example-image-container">
-              <div className={`example-image-preview template-style-${(example.id % 5) + 1}`}>
-                <div className="preview-header">
-                  <div className="preview-name-bar"></div>
-                  <div className="preview-title-bar"></div>
-                  <div className="preview-contact-bar"></div>
+              <div className={`realistic-resume-preview style-${(example.id % 5) + 1}`}>
+                {/* Photo for applicable styles */}
+                {(example.id % 5) === 2 && (
+                  <div className="resume-photo">
+                    <div className="photo-placeholder">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                      </svg>
+                    </div>
+                  </div>
+                )}
+                
+                <div className="resume-header-section">
+                  <h3 className="resume-name">{example.preview?.name || 'John Doe'}</h3>
+                  <p className="resume-title">{example.preview?.title || example.title}</p>
+                  <div className="resume-contact">
+                    <span>📧 email@example.com</span>
+                    <span>📱 +353 85 123 4567</span>
+                    <span>📍 {example.preview?.location || 'Dublin, Ireland'}</span>
+                  </div>
                 </div>
-                <div className="preview-body">
-                  <div className="preview-section">
-                    <div className="preview-section-title"></div>
-                    <div className="preview-text-line"></div>
-                    <div className="preview-text-line short"></div>
-                    <div className="preview-text-line"></div>
+
+                <div className="resume-section">
+                  <h4 className="section-heading">Experience</h4>
+                  <div className="section-content">
+                    <p className="job-title">Senior {example.category} Specialist</p>
+                    <p className="company-name">Tech Company Ltd • 2020 - Present</p>
+                    <ul className="bullet-points">
+                      <li>Led major projects resulting in significant improvements</li>
+                      <li>Collaborated with cross-functional teams</li>
+                      <li>Implemented innovative solutions and strategies</li>
+                    </ul>
                   </div>
-                  <div className="preview-section">
-                    <div className="preview-section-title"></div>
-                    <div className="preview-text-line"></div>
-                    <div className="preview-text-line short"></div>
-                  </div>
-                  <div className="preview-section">
-                    <div className="preview-section-title"></div>
-                    <div className="preview-text-line"></div>
-                    <div className="preview-text-line short"></div>
+                </div>
+
+                <div className="resume-section">
+                  <h4 className="section-heading">Skills</h4>
+                  <div className="skills-preview">
+                    {example.keywords.slice(0, 4).map((skill, idx) => (
+                      <span key={idx} className="skill-pill">{skill}</span>
+                    ))}
                   </div>
                 </div>
               </div>
