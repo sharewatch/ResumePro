@@ -15,36 +15,43 @@
 .editor-tabs [role="tablist"],
 .editor-tabs .tabs-list {
   display: flex !important;
-  gap: 0.375rem !important;
-  padding: 0.5rem !important;
-  background: var(--background-secondary) !important;
-  border-radius: var(--radius-lg) !important;
+  gap: 0.5rem !important;
+  padding: 1rem !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 24px !important;
   margin-bottom: 2rem !important;
   overflow-x: auto !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08) !important;
   border-bottom: none !important;
 }
 
 .editor-tabs [role="tab"],
 .editor-tabs .tabs-trigger,
 .editor-tabs button[data-state] {
-  padding: 0.625rem 1rem !important;
+  padding: 0.75rem 1.25rem !important;
   font-size: 0.875rem !important;
   font-weight: 500 !important;
-  color: var(--text-primary) !important;
-  background: white !important;
-  border: 1.5px solid var(--border-color) !important;
-  border-radius: var(--radius-md) !important;
+  color: #6b7280 !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  border-radius: 16px !important;
   cursor: pointer !important;
-  transition: var(--transition) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
   white-space: nowrap !important;
   position: relative !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05) !important;
 }
 
 .editor-tabs [role="tab"]:hover,
 .editor-tabs button[data-state]:hover {
-  border-color: var(--text-muted) !important;
-  transform: translateY(-1px) !important;
-  box-shadow: var(--shadow-sm) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1) !important;
+  background: rgba(255, 255, 255, 1) !important;
 }
 
 /* Pastel Colors for Sub-Tabs */
