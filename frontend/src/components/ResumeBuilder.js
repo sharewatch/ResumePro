@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
-import { FileText, Save, Download, Sparkles, Upload, BookOpen } from 'lucide-react';
+import { FileText, Download, Sparkles, Upload, BookOpen } from 'lucide-react';
 import ResumeEditor from './ResumeEditor';
 import ResumePreview from './ResumePreview';
 import AIAssistant from './AIAssistant';
