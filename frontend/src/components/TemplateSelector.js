@@ -188,59 +188,110 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
             
             <div className="template-preview" style={{ borderColor: template.color }}>
               {template.layout === 'two-column' ? (
-                <div className="preview-two-column">
-                  <div className="preview-sidebar" style={{ backgroundColor: `${template.color}15` }}>
-                    <div className="preview-photo" style={{ backgroundColor: `${template.color}40` }}></div>
-                    <div className="preview-mini-line" style={{ backgroundColor: `${template.color}60` }}></div>
-                    <div className="preview-mini-line" style={{ backgroundColor: `${template.color}60` }}></div>
-                    <div className="preview-mini-line short" style={{ backgroundColor: `${template.color}60` }}></div>
-                  </div>
-                  <div className="preview-main">
-                    <div className="preview-header-bar" style={{ backgroundColor: template.color }}></div>
-                    <div className="preview-section">
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                      <div className="preview-line short" style={{ backgroundColor: `${template.color}50` }}></div>
+                <div className="realistic-template-preview two-column-layout">
+                  <div className="template-sidebar" style={{ background: `linear-gradient(135deg, ${template.color}15 0%, ${template.color}25 100%)` }}>
+                    <div className="template-photo-circle" style={{ backgroundColor: `${template.color}`, border: `2px solid ${template.color}` }}>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="white">
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                      </svg>
                     </div>
-                    <div className="preview-section">
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}50` }}></div>
+                    <div className="template-contact-section">
+                      <p className="template-mini-heading">Contact</p>
+                      <p className="template-mini-text">📧 email@mail.com</p>
+                      <p className="template-mini-text">📱 +353 85 123</p>
+                      <p className="template-mini-text">📍 Dublin, Ireland</p>
+                    </div>
+                    <div className="template-contact-section">
+                      <p className="template-mini-heading">Skills</p>
+                      <p className="template-mini-text">• JavaScript</p>
+                      <p className="template-mini-text">• React.js</p>
+                      <p className="template-mini-text">• Node.js</p>
+                    </div>
+                  </div>
+                  <div className="template-main-content">
+                    <div className="template-header-name" style={{ color: template.color }}>
+                      <h4>John Smith</h4>
+                      <p>Senior Software Engineer</p>
+                    </div>
+                    <div className="template-content-section">
+                      <h5 className="template-section-title" style={{ color: template.color }}>Experience</h5>
+                      <p className="template-job-title">Senior Developer</p>
+                      <p className="template-company">Tech Corp • 2020-Present</p>
+                      <ul className="template-bullets">
+                        <li>Led development of web applications</li>
+                        <li>Managed team of 5 developers</li>
+                      </ul>
+                    </div>
+                    <div className="template-content-section">
+                      <h5 className="template-section-title" style={{ color: template.color }}>Education</h5>
+                      <p className="template-job-title">BSc Computer Science</p>
+                      <p className="template-company">Trinity College Dublin</p>
                     </div>
                   </div>
                 </div>
               ) : template.layout === 'creative' ? (
-                <div className="preview-creative">
-                  <div className="preview-header-creative" style={{ background: `linear-gradient(135deg, ${template.color} 0%, ${template.color}cc 100%)` }}>
-                    <div className="preview-photo-creative" style={{ backgroundColor: 'white', border: `2px solid white` }}></div>
+                <div className="realistic-template-preview creative-layout">
+                  <div className="template-creative-header" style={{ background: `linear-gradient(135deg, ${template.color} 0%, ${template.color}dd 100%)` }}>
+                    <div className="template-photo-circle" style={{ backgroundColor: 'white', border: '2px solid white' }}>
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill={template.color}>
+                        <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                      </svg>
+                    </div>
+                    <h4 className="template-creative-name">Sarah Johnson</h4>
+                    <p className="template-creative-title">Creative Director</p>
                   </div>
-                  <div className="preview-body-creative">
-                    <div className="preview-columns">
-                      <div className="preview-col">
-                        <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                        <div className="preview-line short" style={{ backgroundColor: `${template.color}50` }}></div>
+                  <div className="template-creative-body">
+                    <div className="template-creative-cols">
+                      <div className="template-creative-col">
+                        <h5 className="template-section-title" style={{ color: template.color }}>Experience</h5>
+                        <p className="template-job-title">Art Director</p>
+                        <p className="template-company">Design Studio • 2019-Present</p>
+                        <ul className="template-bullets">
+                          <li>Led brand design projects</li>
+                          <li>Created visual identities</li>
+                        </ul>
                       </div>
-                      <div className="preview-col">
-                        <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                        <div className="preview-line short" style={{ backgroundColor: `${template.color}50` }}></div>
+                      <div className="template-creative-col">
+                        <h5 className="template-section-title" style={{ color: template.color }}>Skills</h5>
+                        <p className="template-mini-text">Adobe Creative Suite</p>
+                        <p className="template-mini-text">Brand Strategy</p>
+                        <p className="template-mini-text">UI/UX Design</p>
+                        <h5 className="template-section-title" style={{ color: template.color, marginTop: '0.5rem' }}>Education</h5>
+                        <p className="template-job-title">BA Graphic Design</p>
+                        <p className="template-company">NCAD Dublin</p>
                       </div>
                     </div>
                   </div>
                 </div>
               ) : (
-                <div className="preview-single-column">
-                  <div className="preview-header-bar" style={{ backgroundColor: template.color }}></div>
-                  <div className="preview-content">
-                    <div className="preview-section">
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                      <div className="preview-line short" style={{ backgroundColor: `${template.color}50` }}></div>
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}50` }}></div>
+                <div className="realistic-template-preview single-column-layout">
+                  <div className="template-single-header" style={{ borderBottom: `3px solid ${template.color}` }}>
+                    <h4 className="template-single-name" style={{ color: template.color }}>Michael Brown</h4>
+                    <p className="template-single-title">Project Manager</p>
+                    <div className="template-single-contact">
+                      <span>📧 email@mail.com</span>
+                      <span>📱 +353 85 123 4567</span>
+                      <span>📍 Cork, Ireland</span>
                     </div>
-                    <div className="preview-section">
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}50` }}></div>
+                  </div>
+                  <div className="template-single-body">
+                    <div className="template-content-section">
+                      <h5 className="template-section-title" style={{ color: template.color }}>Professional Summary</h5>
+                      <p className="template-summary">Experienced project manager with 8+ years leading cross-functional teams...</p>
                     </div>
-                    <div className="preview-section">
-                      <div className="preview-line" style={{ backgroundColor: `${template.color}80` }}></div>
-                      <div className="preview-line short" style={{ backgroundColor: `${template.color}50` }}></div>
+                    <div className="template-content-section">
+                      <h5 className="template-section-title" style={{ color: template.color }}>Experience</h5>
+                      <p className="template-job-title">Senior Project Manager</p>
+                      <p className="template-company">Enterprise Solutions Ltd • 2018-Present</p>
+                      <ul className="template-bullets">
+                        <li>Managed projects worth €5M+</li>
+                        <li>Led agile transformation</li>
+                      </ul>
+                    </div>
+                    <div className="template-content-section">
+                      <h5 className="template-section-title" style={{ color: template.color }}>Education</h5>
+                      <p className="template-job-title">MBA Business Administration</p>
+                      <p className="template-company">UCD Michael Smurfit</p>
                     </div>
                   </div>
                 </div>
