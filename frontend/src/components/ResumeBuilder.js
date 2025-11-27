@@ -149,14 +149,6 @@ const ResumeBuilder = () => {
               Import Resume
             </Button>
             <Button 
-              variant="outline" 
-              onClick={handleSave}
-              className="save-btn"
-            >
-              <Save size={16} />
-              {saveStatus === 'saved' ? 'Saved!' : saveStatus === 'imported' ? 'Imported!' : saveStatus === 'error' ? 'Error' : 'Save'}
-            </Button>
-            <Button 
               variant="outline"
               onClick={() => setShowAIPanel(!showAIPanel)}
               className={showAIPanel ? 'ai-btn active' : 'ai-btn'}
