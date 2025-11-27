@@ -228,6 +228,33 @@ frontend:
       - working: true
         agent: "main"
         comment: "Fully implemented with 8 font options (including Playfair Display), section spacing slider, font size slider, line height slider, page margins slider, and section ordering with up/down controls. Customization properly passed to ResumePreview and applied via inline styles. All features tested and working."
+      - working: true
+        agent: "testing"
+        comment: "TESTING PASSED: Customise tab accessible and functional. Frosted glass design elements present (14+ elements with backdrop-filter effects). Rounded corner elements (6 cards) with proper styling. Tab switches content correctly and maintains design consistency."
+
+  - task: "Resume Examples with Realistic Previews"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/ResumeExamples.js"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "TESTING PASSED: Resume Examples tab shows 10 example cards with realistic previews. Each card displays actual text content including names (e.g., 'Sarah Johnson'), contact information (email, phone, location), experience sections with bullet points, and skills pills (8 skills per card). 'View Example' button opens modal with complete resume data showing full experience items (10 sections), skills (10 items), and proper formatting. Modal closes correctly. All examples show miniature text-based resume layouts instead of colored bars."
+
+  - task: "Cover Letter with Frosted Glass Design"
+    implemented: true
+    working: true
+    file: "/app/frontend/src/components/CoverLetter.js"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: false
+    status_history:
+      - working: true
+        agent: "testing"
+        comment: "Minor: Cover Letter tab functional with frosted glass elements (13+ elements). Editor sections present for content creation. Missing dedicated 'Job Details' section as separate frosted glass card, but core functionality working with general editor interface."
 
 metadata:
   created_by: "main_agent"
