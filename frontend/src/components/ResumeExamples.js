@@ -818,29 +818,44 @@ const ResumeExamples = ({ onUseTemplate }) => {
                   <h3 className="resume-name">{example.preview?.name || 'John Doe'}</h3>
                   <p className="resume-title">{example.preview?.title || example.title}</p>
                   <div className="resume-contact">
-                    <span>📧 email@example.com</span>
-                    <span>📱 +353 85 123 4567</span>
-                    <span>📍 {example.preview?.location || 'Dublin, Ireland'}</span>
+                    <span>📧 {example.preview?.email?.split('@')[0]}@...</span>
+                    <span>📱 {example.preview?.phone?.substring(0, 10)}...</span>
+                    <span>📍 {example.preview?.location || 'Ireland'}</span>
+                  </div>
+                </div>
+
+                <div className="resume-section">
+                  <h4 className="section-heading">Professional Summary</h4>
+                  <div className="section-content">
+                    <p className="summary-text">{example.preview?.summary?.substring(0, 80)}...</p>
                   </div>
                 </div>
 
                 <div className="resume-section">
                   <h4 className="section-heading">Experience</h4>
                   <div className="section-content">
-                    <p className="job-title">Senior {example.category} Specialist</p>
-                    <p className="company-name">Tech Company Ltd • 2020 - Present</p>
+                    <p className="job-title">{example.preview?.experience?.[0]?.title || `Senior ${example.category} Specialist`}</p>
+                    <p className="company-name">{example.preview?.experience?.[0]?.company || 'Tech Company Ltd'} • {example.preview?.experience?.[0]?.period || '2020 - Present'}</p>
                     <ul className="bullet-points">
-                      <li>Led major projects resulting in significant improvements</li>
-                      <li>Collaborated with cross-functional teams</li>
-                      <li>Implemented innovative solutions and strategies</li>
+                      {(example.preview?.experience?.[0]?.highlights || ['Led major projects resulting in significant improvements', 'Collaborated with cross-functional teams']).slice(0, 2).map((bullet, idx) => (
+                        <li key={idx}>{bullet.substring(0, 50)}...</li>
+                      ))}
                     </ul>
+                  </div>
+                </div>
+
+                <div className="resume-section">
+                  <h4 className="section-heading">Education</h4>
+                  <div className="section-content">
+                    <p className="job-title">{example.preview?.education?.[0]?.degree || 'Bachelor of Science'}</p>
+                    <p className="company-name">{example.preview?.education?.[0]?.school || 'University'}</p>
                   </div>
                 </div>
 
                 <div className="resume-section">
                   <h4 className="section-heading">Skills</h4>
                   <div className="skills-preview">
-                    {example.keywords.slice(0, 4).map((skill, idx) => (
+                    {(example.preview?.skills || example.keywords).slice(0, 6).map((skill, idx) => (
                       <span key={idx} className="skill-pill">{skill}</span>
                     ))}
                   </div>
