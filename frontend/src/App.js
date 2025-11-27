@@ -1,5 +1,6 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Landing from "./components/Landing";
 import ResumeBuilder from "./components/ResumeBuilder";
 
 function App() {
@@ -7,7 +8,8 @@ function App() {
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<ResumeBuilder />} />
+          <Route path="/" element={<Landing />} />
+          <Route path="/builder" element={<ResumeBuilder />} />
         </Routes>
       </BrowserRouter>
     </div>
