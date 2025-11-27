@@ -900,6 +900,13 @@
   margin: 0 0 0.15rem 0;
 }
 
+.summary-text {
+  font-size: 4.5px;
+  color: #4b5563;
+  line-height: 1.4;
+  margin: 0;
+}
+
 .bullet-points {
   margin: 0;
   padding-left: 0.4rem;
