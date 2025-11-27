@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
@@ -21,6 +22,7 @@ const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
 const ResumeBuilder = () => {
+  const navigate = useNavigate();
   const [resumeData, setResumeData] = useState(mockResumeData);
   const [selectedTemplate, setSelectedTemplate] = useState('professional');
   const [customColor, setCustomColor] = useState(null);
@@ -119,7 +121,7 @@ const ResumeBuilder = () => {
           <div className="header-left">
             <Button 
               variant="ghost" 
-              onClick={() => window.location.href = '/'}
+              onClick={() => navigate('/')}
               className="home-btn"
               title="Home"
               style={{ padding: '0.5rem' }}
