@@ -9,6 +9,29 @@ const Landing = () => {
 
   return (
     <div className="landing-page">
+      {/* Header */}
+      <header className="landing-header">
+        <div className="header-container">
+          <div className="logo-section">
+            <img 
+              src="/recruitment_logo.jpg" 
+              alt="Resume Builder Pro" 
+              className="logo-image"
+            />
+            <div className="logo-text">
+              <h1>Resume Builder Pro</h1>
+              <p>AI-Powered</p>
+            </div>
+          </div>
+          <Button 
+            onClick={() => navigate('/builder')}
+            className="header-cta-button"
+          >
+            Get Started
+          </Button>
+        </div>
+      </header>
+
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-content">
