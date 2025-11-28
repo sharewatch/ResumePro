@@ -190,21 +190,36 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
             
             <div className="template-preview">
               <div className="template-preview-inner">
+                {/* Professional Templates */}
                 {template.id === 'professional' && <ProfessionalPreview colorScheme="navy" />}
-                {template.id === 'modern' && <ModernPreview colorScheme="electric" />}
-                {template.id === 'creative' && <CreativePreview colorScheme="vibrant" />}
-                {template.id === 'simple' && <SimplePreview colorScheme="classic" />}
                 {template.id === 'executive' && <ProfessionalPreview colorScheme="charcoal" />}
-                {template.id === 'technical' && <ModernPreview colorScheme="ocean" />}
-                {template.id === 'designer' && <CreativePreview colorScheme="cosmic" />}
-                {template.id === 'minimal' && <SimplePreview colorScheme="warm" />}
                 {template.id === 'corporate' && <ProfessionalPreview colorScheme="forest" />}
-                {template.id === 'startup' && <ModernPreview colorScheme="sunset" />}
-                {template.id === 'portfolio' && <CreativePreview colorScheme="tropical" />}
-                {template.id === 'academic' && <SimplePreview colorScheme="cool" />}
                 {template.id === 'sales' && <ProfessionalPreview colorScheme="burgundy" />}
+                
+                {/* Modern Templates */}
+                {template.id === 'modern' && <ModernPreview colorScheme="electric" />}
+                {template.id === 'technical' && <ModernPreview colorScheme="ocean" />}
+                {template.id === 'startup' && <ModernPreview colorScheme="sunset" />}
                 {template.id === 'marketing' && <ModernPreview colorScheme="emerald" />}
+                
+                {/* Creative Templates */}
+                {template.id === 'creative' && <CreativePreview colorScheme="vibrant" />}
+                {template.id === 'designer' && <CreativePreview colorScheme="cosmic" />}
+                {template.id === 'portfolio' && <CreativePreview colorScheme="tropical" />}
+                
+                {/* Simple Templates */}
+                {template.id === 'simple' && <SimplePreview colorScheme="classic" />}
+                {template.id === 'minimal' && <SimplePreview colorScheme="warm" />}
+                {template.id === 'academic' && <SimplePreview colorScheme="cool" />}
                 {template.id === 'healthcare' && <SimplePreview colorScheme="classic" />}
+                
+                {/* Fallback based on layout */}
+                {!['professional', 'executive', 'corporate', 'sales', 'modern', 'technical', 'startup', 'marketing', 'creative', 'designer', 'portfolio', 'simple', 'minimal', 'academic', 'healthcare'].includes(template.id) && (
+                  template.layout === 'two-column' ? <ModernPreview colorScheme="electric" /> :
+                  template.layout === 'creative' ? <CreativePreview colorScheme="vibrant" /> :
+                  template.layout === 'minimal' ? <SimplePreview colorScheme="classic" /> :
+                  <ProfessionalPreview colorScheme="navy" />
+                )}
               </div>
             </div>
             
