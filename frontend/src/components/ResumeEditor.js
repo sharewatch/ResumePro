@@ -447,11 +447,11 @@ const ResumeEditor = ({ resumeData, setResumeData, selectedTemplate, setSelected
                   />
                 </div>
                 <div className="form-field">
-                  <label>GPA (Optional)</label>
+                  <label>Qualification (Optional)</label>
                   <Input
-                    value={edu.gpa}
-                    onChange={(e) => updateEducation(edu.id, 'gpa', e.target.value)}
-                    placeholder="3.8"
+                    value={edu.qualification || edu.gpa}
+                    onChange={(e) => updateEducation(edu.id, 'qualification', e.target.value)}
+                    placeholder="First Class Honours"
                   />
                 </div>
               </div>
