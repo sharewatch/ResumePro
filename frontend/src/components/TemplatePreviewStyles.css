@@ -32,7 +32,7 @@
   font-size: 16px;
   letter-spacing: 4px;
   text-transform: uppercase;
-  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.95);
   margin-bottom: 20px;
 }
 
@@ -42,7 +42,7 @@
   flex-wrap: wrap;
   gap: 24px;
   font-size: 14px;
-  opacity: 0.95;
+  color: rgba(255, 255, 255, 0.98);
 }
 
 .resume-professional .main {
