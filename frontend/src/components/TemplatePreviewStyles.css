@@ -10,9 +10,13 @@
 
 .resume-professional .header {
   background: #1e3a5f;
-  color: white;
+  color: white !important;
   padding: 48px 60px 40px;
   text-align: center;
+}
+
+.resume-professional .header * {
+  color: white !important;
 }
 
 .resume-professional .header.charcoal { background: #2d3748; }
@@ -26,6 +30,7 @@
   letter-spacing: 2px;
   margin-bottom: 8px;
   text-transform: uppercase;
+  color: white !important;
 }
 
 .resume-professional .title {
