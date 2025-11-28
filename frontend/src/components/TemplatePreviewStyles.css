@@ -191,8 +191,12 @@
 
 .resume-modern .header {
   background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-  color: white;
+  color: white !important;
   padding: 50px;
+}
+
+.resume-modern .header * {
+  color: white !important;
 }
 
 .resume-modern .header.sunset { background: linear-gradient(135deg, #ea580c 0%, #f97316 100%); }
@@ -206,12 +210,13 @@
   font-weight: 700 !important;
   margin-bottom: 8px;
   letter-spacing: -1px;
+  color: white !important;
 }
 
 .resume-modern .title {
   font-size: 18px;
   font-weight: 500;
-  color: white;
+  color: white !important;
   opacity: 0.95;
   margin-bottom: 24px;
 }
