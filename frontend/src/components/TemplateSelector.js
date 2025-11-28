@@ -2,7 +2,9 @@ import React from 'react';
 import { Card } from './ui/card';
 import { Badge } from './ui/badge';
 import { Check } from 'lucide-react';
+import { ProfessionalPreview, ModernPreview, CreativePreview, SimplePreview } from './TemplatePreview';
 import './TemplateSelector.css';
+import './TemplatePreview.css';
 
 const templates = [
   {
