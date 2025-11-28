@@ -9,14 +9,14 @@ import './TemplateCustomizer.css';
 
 const TemplateCustomizer = ({ customization, onCustomizationChange }) => {
   const fonts = [
-    { value: 'inter', label: 'Inter (Modern Sans-serif)' },
-    { value: 'roboto', label: 'Roboto (Clean Sans-serif)' },
-    { value: 'lato', label: 'Lato (Professional Sans-serif)' },
-    { value: 'open-sans', label: 'Open Sans (Friendly Sans-serif)' },
-    { value: 'playfair', label: 'Playfair Display (Elegant Serif)' },
-    { value: 'georgia', label: 'Georgia (Classic Serif)' },
-    { value: 'merriweather', label: 'Merriweather (Readable Serif)' },
-    { value: 'source-code-pro', label: 'Source Code Pro (Tech Monospace)' }
+    { value: 'inter', label: 'Inter - Modern sans-serif' },
+    { value: 'roboto', label: 'Roboto - Clean sans-serif' },
+    { value: 'lato', label: 'Lato - Professional sans-serif' },
+    { value: 'open-sans', label: 'Open Sans - Friendly sans-serif' },
+    { value: 'playfair', label: 'Playfair Display - Elegant serif' },
+    { value: 'georgia', label: 'Georgia - Classic serif' },
+    { value: 'merriweather', label: 'Merriweather - Readable serif' },
+    { value: 'source-code-pro', label: 'Source Code Pro - Technical mono' }
   ];
 
   const lineHeightOptions = [
