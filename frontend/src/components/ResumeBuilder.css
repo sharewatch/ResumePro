@@ -321,38 +321,49 @@
 .welcome-features {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
-  margin-top: 2rem;
+  gap: 2.5rem;
+  margin-top: 2.5rem;
 }
 
 .welcome-feature {
   text-align: center;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.welcome-feature:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.15);
 }
 
 .welcome-feature-icon {
-  width: 60px;
-  height: 60px;
-  margin: 0 auto 1rem;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1.25rem;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
 }
 
 .welcome-feature h4 {
   font-size: 1.125rem;
   font-weight: 600;
-  color: var(--text-primary);
-  margin-bottom: 0.5rem;
+  color: #1f2937;
+  margin-bottom: 0.625rem;
 }
 
 .welcome-feature p {
   font-size: 0.9375rem;
-  color: var(--text-secondary);
+  color: #6b7280;
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
 .welcome-steps {
