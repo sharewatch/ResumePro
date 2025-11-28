@@ -2,21 +2,21 @@
 
 export const mockResumeData = {
   personalInfo: {
-    fullName: "Alex Morgan",
-    email: "alex.morgan@email.com",
-    phone: "+1 (555) 123-4567",
-    location: "San Francisco, CA",
-    linkedin: "linkedin.com/in/alexmorgan",
-    portfolio: "alexmorgan.dev",
+    fullName: "Pat Ronan",
+    email: "pat.ronan@recruitment.ie",
+    phone: "+353 (061) 123-4567",
+    location: "Limerick",
+    linkedin: "",
+    portfolio: "",
     photo: ""
   },
-  summary: "Results-driven Product Manager with 5+ years of experience leading cross-functional teams to deliver innovative AI-powered products. Proven track record of launching features that increased user engagement by 40% and revenue by $2M annually.",
+  summary: "Results-driven Product Manager with 5+ years of experience leading cross-functional teams to deliver innovative AI-powered products. Proven track record of launching features that increased user engagement by 40% and revenue by €2M annually.",
   experience: [
     {
       id: "exp1",
       title: "Senior Product Manager",
       company: "TechCorp AI",
-      location: "San Francisco, CA",
+      location: "Limerick",
       startDate: "01-01-2021",
       endDate: "Present",
       current: true,
@@ -24,14 +24,14 @@ export const mockResumeData = {
         "Led product strategy for AI-powered analytics platform serving 10,000+ enterprise users",
         "Increased user engagement by 40% through data-driven feature prioritisation",
         "Managed cross-functional team of 12 engineers, designers, and data scientists",
-        "Launched 3 major features that generated $2M in additional annual revenue"
+        "Launched 3 major features that generated €2M in additional annual revenue"
       ]
     },
     {
       id: "exp2",
       title: "Product Manager",
       company: "StartupHub",
-      location: "San Francisco, CA",
+      location: "Limerick",
       startDate: "01-06-2019",
       endDate: "31-12-2020",
       current: false,
@@ -46,18 +46,18 @@ export const mockResumeData = {
     {
       id: "edu1",
       degree: "Master of Business Administration",
-      school: "Stanford University",
-      location: "Stanford, CA",
+      school: "UL",
+      location: "Limerick",
       graduationDate: "2019",
-      gpa: "3.8"
+      qualification: "First Class Honours"
     },
     {
       id: "edu2",
       degree: "Bachelor of Science in Computer Science",
-      school: "UC Berkeley",
-      location: "Berkeley, CA",
+      school: "UL",
+      location: "Limerick",
       graduationDate: "2017",
-      gpa: "3.6"
+      qualification: "2:1 Honours"
     }
   ],
   skills: [
