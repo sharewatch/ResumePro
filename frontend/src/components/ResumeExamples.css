@@ -881,36 +881,40 @@
 }
 
 .section-heading {
-  font-size: 6px;
+  font-size: 7.5px;
   font-weight: 700;
   color: #111827;
-  margin: 0 0 0.2rem 0;
+  margin: 0 0 0.25rem 0;
   text-transform: uppercase;
-  letter-spacing: 0.3px;
+  letter-spacing: 0.4px;
+  line-height: 1.2;
 }
 
 .section-content {
-  font-size: 5px;
+  font-size: 6.5px;
 }
 
 .job-title {
-  font-size: 5.5px;
+  font-size: 7px;
   font-weight: 600;
   color: #374151;
-  margin: 0 0 0.1rem 0;
+  margin: 0 0 0.15rem 0;
+  letter-spacing: 0.2px;
 }
 
 .company-name {
-  font-size: 4.5px;
+  font-size: 5.5px;
   color: #6b7280;
-  margin: 0 0 0.15rem 0;
+  margin: 0 0 0.2rem 0;
+  letter-spacing: 0.2px;
 }
 
 .summary-text {
-  font-size: 4.5px;
+  font-size: 5.5px;
   color: #4b5563;
   line-height: 1.4;
   margin: 0;
+  letter-spacing: 0.1px;
 }
 
 .bullet-points {
