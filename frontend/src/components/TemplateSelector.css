@@ -109,11 +109,12 @@
 }
 
 .template-preview-inner {
-  transform: scale(0.55);
-  transform-origin: top left;
-  width: 181.8%;
-  height: 181.8%;
+  zoom: 0.55;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
 }
 
 .preview-placeholder {
