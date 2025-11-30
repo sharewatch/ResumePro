@@ -114,16 +114,26 @@
   width: 181.8%;
   height: 181.8%;
   overflow: hidden;
-  -webkit-font-smoothing: subpixel-antialiased;
-  -moz-osx-font-smoothing: auto;
-  backface-visibility: hidden;
-  perspective: 1000px;
+  will-change: transform;
 }
 
+/* Force better font rendering for scaled content */
+.template-preview-inner,
 .template-preview-inner * {
-  -webkit-font-smoothing: subpixel-antialiased !important;
-  -moz-osx-font-smoothing: auto !important;
-  text-rendering: geometricPrecision !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  text-rendering: optimizeLegibility !important;
+  font-smooth: always !important;
+  -webkit-text-size-adjust: 100% !important;
+  font-kerning: normal !important;
+}
+
+/* Prevent font-weight from causing issues in scaled transforms */
+.template-preview-inner .name,
+.template-preview-inner .title,
+.template-preview-inner .job-title,
+.template-preview-inner .section-title {
+  letter-spacing: 0.02em !important;
 }
 
 .preview-placeholder {
