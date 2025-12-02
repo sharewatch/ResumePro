@@ -922,11 +922,11 @@
 }
 
 .summary-text {
-  font-size: 7px;
+  font-size: 8px !important;
   color: #4b5563;
-  line-height: 1.5;
+  line-height: 1.6 !important;
   margin: 0;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.3px !important;
 }
 
 .bullet-points {
