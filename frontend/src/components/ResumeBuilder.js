@@ -41,7 +41,6 @@ const ResumeBuilder = () => {
     suggestions: []
   });
   const [showAIPanel, setShowAIPanel] = useState(false);
-  const [showExportDialog, setShowExportDialog] = useState(false);
   const [showImportDialog, setShowImportDialog] = useState(false);
   const [showSkillsImport, setShowSkillsImport] = useState(false);
   const [activeTab, setActiveTab] = useState('edit');
