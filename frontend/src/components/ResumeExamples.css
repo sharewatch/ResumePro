@@ -936,11 +936,13 @@
 }
 
 .bullet-points li {
-  font-size: 4.5px;
+  font-size: 7px !important;
   color: #4b5563;
-  margin-bottom: 0.1rem;
+  margin-bottom: 0.2rem;
   position: relative;
-  padding-left: 0.3rem;
+  padding-left: 0.4rem;
+  letter-spacing: 0.2px !important;
+  line-height: 1.5 !important;
 }
 
 .bullet-points li:before {
