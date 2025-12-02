@@ -181,13 +181,30 @@ const ResumeBuilder = () => {
               <Sparkles size={16} />
               AI Assistant
             </Button>
-            <Button 
-              onClick={handleExport}
-              className="export-btn"
-            >
-              <Download size={16} />
-              Export
-            </Button>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button className="export-btn">
+                  <Download size={16} />
+                  Export
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="w-56">
+                <DropdownMenuItem onClick={() => handleExport('pdf')} className="cursor-pointer">
+                  <FileText size={16} className="mr-2" />
+                  <div className="flex flex-col">
+                    <span className="font-semibold">Download PDF</span>
+                    <span className="text-xs text-muted-foreground">Best for applications and printing</span>
+                  </div>
+                </DropdownMenuItem>
+                <DropdownMenuItem onClick={() => handleExport('docx')} className="cursor-pointer">
+                  <FileText size={16} className="mr-2" />
+                  <div className="flex flex-col">
+                    <span className="font-semibold">Download DOCX</span>
+                    <span className="text-xs text-muted-foreground">Editable in Word</span>
+                  </div>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
           </div>
         </div>
       </header>
