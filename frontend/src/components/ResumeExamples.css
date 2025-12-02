@@ -861,13 +861,13 @@
 }
 
 .resume-title {
-  font-size: 10px;
-  font-weight: 600;
+  font-size: 12px !important;
+  font-weight: 600 !important;
   color: #6b7280;
-  margin: 0 0 0.5rem 0;
-  letter-spacing: 0.7px;
-  line-height: 1.5;
-  word-spacing: 0.15em;
+  margin: 0 0 0.6rem 0;
+  letter-spacing: 0.8px !important;
+  line-height: 1.7 !important;
+  word-spacing: 0.25em !important;
 }
 
 .resume-contact {
