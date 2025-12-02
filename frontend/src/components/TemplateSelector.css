@@ -109,27 +109,38 @@
 }
 
 .template-preview-inner {
-  transform: scale(0.55);
-  transform-origin: top left;
-  width: 181.8%;
-  height: 181.8%;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
-  will-change: transform;
+  transform: scale(1);
+  transform-origin: top left;
 }
 
-/* Force better font rendering for scaled content */
+/* REMOVE transform scale - use actual smaller sizes instead */
+.template-preview-inner .resume-professional,
+.template-preview-inner .resume-modern,
+.template-preview-inner .resume-creative,
+.template-preview-inner .resume-simple {
+  max-width: 467px;
+  font-size: 55%;
+}
+
+/* Force better font rendering */
 .template-preview-inner,
 .template-preview-inner * {
   -webkit-font-smoothing: antialiased !important;
   -moz-osx-font-smoothing: grayscale !important;
   text-rendering: optimizeLegibility !important;
   font-smooth: always !important;
-  -webkit-text-size-adjust: 100% !important;
-  font-kerning: normal !important;
+  -webkit-text-size-adjust: none !important;
+  font-kerning: auto !important;
 }
 
-/* Prevent font-weight from causing issues in scaled transforms */
-.template-preview-inner .name,
+/* Add letter spacing for legibility at small sizes */
+.template-preview-inner .name {
+  letter-spacing: 0.03em !important;
+}
+
 .template-preview-inner .title,
 .template-preview-inner .job-title,
 .template-preview-inner .section-title {
