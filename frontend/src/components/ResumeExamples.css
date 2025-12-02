@@ -873,9 +873,11 @@
 .resume-contact {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
-  font-size: 4px;
+  gap: 0.4rem;
+  font-size: 7px !important;
   color: #9ca3af;
+  letter-spacing: 0.3px !important;
+  line-height: 1.5 !important;
 }
 
 .resume-contact span {
