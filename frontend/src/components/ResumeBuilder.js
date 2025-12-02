@@ -68,8 +68,31 @@ const ResumeBuilder = () => {
     }
   };
 
-  const handleExport = () => {
-    setShowExportDialog(true);
+  const handleExport = async (format) => {
+    try {
+      const response = await axios.post(
+        `${API}/export/${format}`,
+        { resumeData, template: selectedTemplate },
+        { responseType: 'blob' }
+      );
+      
+      // Create download link
+      const url = window.URL.createObjectURL(new Blob([response.data]));
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', `${resumeData.personalInfo.fullName.replace(/\s+/g, '_')}_Resume.${format}`);
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.URL.revokeObjectURL(url);
+      
+      setSaveStatus('exported');
+      setTimeout(() => setSaveStatus(''), 2000);
+    } catch (error) {
+      console.error('Export failed:', error);
+      setSaveStatus('error');
+      setTimeout(() => setSaveStatus(''), 3000);
+    }
   };
 
   const handleImportComplete = (parsedData) => {
