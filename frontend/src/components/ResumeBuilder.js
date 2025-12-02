@@ -187,19 +187,37 @@ const ResumeBuilder = () => {
                   Export
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="end" className="w-56">
-                <DropdownMenuItem onClick={() => handleExport('pdf')} className="cursor-pointer">
-                  <FileText size={16} className="mr-2" />
-                  <div className="flex flex-col">
-                    <span className="font-semibold">Download PDF</span>
-                    <span className="text-xs text-muted-foreground">Best for applications and printing</span>
+              <DropdownMenuContent align="end" style={{ minWidth: '250px', zIndex: 10000 }}>
+                <DropdownMenuItem 
+                  onClick={() => handleExport('pdf')} 
+                  style={{ 
+                    cursor: 'pointer', 
+                    padding: '12px 16px',
+                    display: 'flex',
+                    alignItems: 'flex-start',
+                    gap: '12px'
+                  }}
+                >
+                  <FileText size={20} style={{ marginTop: '2px', flexShrink: 0 }} />
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                    <span style={{ fontWeight: '600', fontSize: '14px' }}>Download PDF</span>
+                    <span style={{ fontSize: '12px', color: '#64748b' }}>Best for applications and printing</span>
                   </div>
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => handleExport('docx')} className="cursor-pointer">
-                  <FileText size={16} className="mr-2" />
-                  <div className="flex flex-col">
-                    <span className="font-semibold">Download DOCX</span>
-                    <span className="text-xs text-muted-foreground">Editable in Word</span>
+                <DropdownMenuItem 
+                  onClick={() => handleExport('docx')} 
+                  style={{ 
+                    cursor: 'pointer', 
+                    padding: '12px 16px',
+                    display: 'flex',
+                    alignItems: 'flex-start',
+                    gap: '12px'
+                  }}
+                >
+                  <FileText size={20} style={{ marginTop: '2px', flexShrink: 0 }} />
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                    <span style={{ fontWeight: '600', fontSize: '14px' }}>Download DOCX</span>
+                    <span style={{ fontSize: '12px', color: '#64748b' }}>Editable in Word</span>
                   </div>
                 </DropdownMenuItem>
               </DropdownMenuContent>
