@@ -899,7 +899,9 @@
 }
 
 .section-content {
-  font-size: 8px;
+  font-size: 9px !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0.2px !important;
 }
 
 .job-title {
