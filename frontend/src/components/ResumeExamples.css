@@ -148,7 +148,7 @@
 
 .example-image-container {
   position: relative;
-  height: 450px;
+  height: 500px;
   background: linear-gradient(135deg, #ffeef8 0%, #e0f2fe 100%);
   overflow: hidden;
   border-radius: 20px 20px 0 0;
