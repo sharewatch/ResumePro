@@ -845,9 +845,10 @@
 }
 
 .resume-header-section {
-  margin-bottom: 0.5rem;
-  padding-bottom: 0.4rem;
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.5rem;
   border-bottom: 1px solid #e5e7eb;
+  min-height: 50px;
 }
 
 .resume-name {
