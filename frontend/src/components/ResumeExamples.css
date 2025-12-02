@@ -959,12 +959,14 @@
 }
 
 .skill-pill {
-  font-size: 4px;
-  padding: 0.15rem 0.3rem;
+  font-size: 7px !important;
+  padding: 0.2rem 0.4rem;
   background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
   color: #5b21b6;
   border-radius: 6px;
-  font-weight: 600;
+  font-weight: 600 !important;
+  letter-spacing: 0.2px !important;
+  line-height: 1.4 !important;
 }
 
 /* Style Variations */
