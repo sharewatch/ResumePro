@@ -357,14 +357,6 @@ const ResumeBuilder = () => {
       </div>
 
       {/* Dialogs */}
-      {showExportDialog && (
-        <ExportDialog 
-          resumeData={resumeData}
-          template={selectedTemplate}
-          onClose={() => setShowExportDialog(false)}
-        />
-      )}
-
       {showImportDialog && (
         <ResumeImport
           onImportComplete={handleImportComplete}
