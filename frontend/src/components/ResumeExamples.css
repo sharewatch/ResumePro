@@ -914,10 +914,11 @@
 }
 
 .company-name {
-  font-size: 7px;
+  font-size: 8px !important;
   color: #6b7280;
-  margin: 0 0 0.25rem 0;
-  letter-spacing: 0.3px;
+  margin: 0 0 0.3rem 0;
+  letter-spacing: 0.4px !important;
+  line-height: 1.5 !important;
 }
 
 .summary-text {
