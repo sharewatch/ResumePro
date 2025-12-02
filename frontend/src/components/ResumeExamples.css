@@ -851,13 +851,13 @@
 }
 
 .resume-name {
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 16px !important;
+  font-weight: 700 !important;
   color: #111827;
-  margin: 0 0 0.4rem 0;
-  letter-spacing: 1px;
-  line-height: 1.4;
-  word-spacing: 0.2em;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: 1.2px !important;
+  line-height: 1.6 !important;
+  word-spacing: 0.3em !important;
 }
 
 .resume-title {
