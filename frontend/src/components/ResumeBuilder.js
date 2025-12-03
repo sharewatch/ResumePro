@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from './ui/tabs';
 import { Button } from './ui/button';
 import { Badge } from './ui/badge';
-import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from './ui/dropdown-menu';
 import { FileText, Download, Sparkles, Upload, BookOpen } from 'lucide-react';
 import ResumeEditor from './ResumeEditor';
 import ResumePreview from './ResumePreview';
