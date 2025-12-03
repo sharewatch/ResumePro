@@ -180,74 +180,107 @@ const ResumeBuilder = () => {
               <Sparkles size={16} />
               AI Assistant
             </Button>
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button className="export-btn">
-                  <Download size={16} />
-                  Export
-                </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent align="end">
-                <DropdownMenuItem 
-                  onSelect={() => handleExport('pdf')} 
-                  style={{ 
-                    cursor: 'pointer', 
-                    display: 'block',
-                    padding: '14px 16px',
-                    userSelect: 'none',
-                    minHeight: '70px'
+            <div style={{ position: 'relative', display: 'inline-block' }}>
+              <Button 
+                className="export-btn"
+                onClick={() => {
+                  const menu = document.getElementById('export-menu');
+                  if (menu) {
+                    menu.style.display = menu.style.display === 'none' ? 'block' : 'none';
+                  }
+                }}
+              >
+                <Download size={16} />
+                Export
+              </Button>
+              <div 
+                id="export-menu"
+                style={{
+                  display: 'none',
+                  position: 'absolute',
+                  top: '100%',
+                  right: 0,
+                  marginTop: '8px',
+                  minWidth: '300px',
+                  background: 'white',
+                  border: '1px solid #e5e7eb',
+                  borderRadius: '12px',
+                  boxShadow: '0 10px 40px rgba(0, 0, 0, 0.15)',
+                  padding: '12px',
+                  zIndex: 10000
+                }}
+              >
+                <div
+                  onClick={() => {
+                    handleExport('pdf');
+                    document.getElementById('export-menu').style.display = 'none';
+                  }}
+                  style={{
+                    padding: '16px',
+                    cursor: 'pointer',
+                    borderRadius: '8px',
+                    marginBottom: '8px',
+                    background: 'rgba(248, 250, 252, 0.5)',
+                    border: '1px solid #e5e7eb',
+                    transition: 'all 0.2s'
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.background = 'rgba(139, 92, 246, 0.1)';
+                    e.currentTarget.style.borderColor = '#8b5cf6';
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.background = 'rgba(248, 250, 252, 0.5)';
+                    e.currentTarget.style.borderColor = '#e5e7eb';
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                    <FileText size={20} style={{ marginTop: '2px', flexShrink: 0, color: '#ef4444' }} />
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', flex: 1 }}>
-                      <span style={{ 
-                        fontWeight: '700', 
-                        fontSize: '15px', 
-                        color: '#0f172a', 
-                        lineHeight: '1.2',
-                        display: 'block'
-                      }}>Download PDF</span>
-                      <span style={{ 
-                        fontSize: '12px', 
-                        color: '#64748b', 
-                        lineHeight: '1.4',
-                        display: 'block'
-                      }}>Best for applications and printing</span>
+                  <div style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
+                    <FileText size={20} style={{ color: '#ef4444', flexShrink: 0 }} />
+                    <div>
+                      <div style={{ fontWeight: '700', fontSize: '15px', color: '#0f172a', marginBottom: '4px' }}>
+                        Download PDF
+                      </div>
+                      <div style={{ fontSize: '12px', color: '#64748b' }}>
+                        Best for applications and printing
+                      </div>
                     </div>
                   </div>
-                </DropdownMenuItem>
-                <DropdownMenuItem 
-                  onSelect={() => handleExport('docx')} 
-                  style={{ 
-                    cursor: 'pointer', 
-                    display: 'block',
-                    padding: '14px 16px',
-                    userSelect: 'none',
-                    minHeight: '70px'
+                </div>
+                <div
+                  onClick={() => {
+                    handleExport('docx');
+                    document.getElementById('export-menu').style.display = 'none';
+                  }}
+                  style={{
+                    padding: '16px',
+                    cursor: 'pointer',
+                    borderRadius: '8px',
+                    background: 'rgba(248, 250, 252, 0.5)',
+                    border: '1px solid #e5e7eb',
+                    transition: 'all 0.2s'
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.background = 'rgba(139, 92, 246, 0.1)';
+                    e.currentTarget.style.borderColor = '#8b5cf6';
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.background = 'rgba(248, 250, 252, 0.5)';
+                    e.currentTarget.style.borderColor = '#e5e7eb';
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                    <FileText size={20} style={{ marginTop: '2px', flexShrink: 0, color: '#2563eb' }} />
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', flex: 1 }}>
-                      <span style={{ 
-                        fontWeight: '700', 
-                        fontSize: '15px', 
-                        color: '#0f172a', 
-                        lineHeight: '1.2',
-                        display: 'block'
-                      }}>Download DOCX</span>
-                      <span style={{ 
-                        fontSize: '12px', 
-                        color: '#64748b', 
-                        lineHeight: '1.4',
-                        display: 'block'
-                      }}>Editable in Word</span>
+                  <div style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
+                    <FileText size={20} style={{ color: '#2563eb', flexShrink: 0 }} />
+                    <div>
+                      <div style={{ fontWeight: '700', fontSize: '15px', color: '#0f172a', marginBottom: '4px' }}>
+                        Download DOCX
+                      </div>
+                      <div style={{ fontSize: '12px', color: '#64748b' }}>
+                        Editable in Word
+                      </div>
                     </div>
                   </div>
-                </DropdownMenuItem>
-              </DropdownMenuContent>
-            </DropdownMenu>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </header>
