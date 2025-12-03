@@ -189,35 +189,61 @@ const ResumeBuilder = () => {
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end">
                 <DropdownMenuItem 
-                  onClick={() => handleExport('pdf')} 
+                  onSelect={() => handleExport('pdf')} 
                   style={{ 
                     cursor: 'pointer', 
-                    display: 'flex',
-                    alignItems: 'flex-start',
-                    gap: '12px',
-                    userSelect: 'none'
+                    display: 'block',
+                    padding: '14px 16px',
+                    userSelect: 'none',
+                    minHeight: '70px'
                   }}
                 >
-                  <FileText size={20} style={{ marginTop: '2px', flexShrink: 0, color: '#ef4444' }} />
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', flex: 1 }}>
-                    <span style={{ fontWeight: '700', fontSize: '15px', color: '#0f172a', lineHeight: '1.4' }}>Download PDF</span>
-                    <span style={{ fontSize: '12px', color: '#64748b', lineHeight: '1.5' }}>Best for applications and printing</span>
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                    <FileText size={20} style={{ marginTop: '2px', flexShrink: 0, color: '#ef4444' }} />
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', flex: 1 }}>
+                      <span style={{ 
+                        fontWeight: '700', 
+                        fontSize: '15px', 
+                        color: '#0f172a', 
+                        lineHeight: '1.2',
+                        display: 'block'
+                      }}>Download PDF</span>
+                      <span style={{ 
+                        fontSize: '12px', 
+                        color: '#64748b', 
+                        lineHeight: '1.4',
+                        display: 'block'
+                      }}>Best for applications and printing</span>
+                    </div>
                   </div>
                 </DropdownMenuItem>
                 <DropdownMenuItem 
-                  onClick={() => handleExport('docx')} 
+                  onSelect={() => handleExport('docx')} 
                   style={{ 
                     cursor: 'pointer', 
-                    display: 'flex',
-                    alignItems: 'flex-start',
-                    gap: '12px',
-                    userSelect: 'none'
+                    display: 'block',
+                    padding: '14px 16px',
+                    userSelect: 'none',
+                    minHeight: '70px'
                   }}
                 >
-                  <FileText size={20} style={{ marginTop: '2px', flexShrink: 0, color: '#2563eb' }} />
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '4px', flex: 1 }}>
-                    <span style={{ fontWeight: '700', fontSize: '15px', color: '#0f172a', lineHeight: '1.4' }}>Download DOCX</span>
-                    <span style={{ fontSize: '12px', color: '#64748b', lineHeight: '1.5' }}>Editable in Word</span>
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                    <FileText size={20} style={{ marginTop: '2px', flexShrink: 0, color: '#2563eb' }} />
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', flex: 1 }}>
+                      <span style={{ 
+                        fontWeight: '700', 
+                        fontSize: '15px', 
+                        color: '#0f172a', 
+                        lineHeight: '1.2',
+                        display: 'block'
+                      }}>Download DOCX</span>
+                      <span style={{ 
+                        fontSize: '12px', 
+                        color: '#64748b', 
+                        lineHeight: '1.4',
+                        display: 'block'
+                      }}>Editable in Word</span>
+                    </div>
                   </div>
                 </DropdownMenuItem>
               </DropdownMenuContent>
