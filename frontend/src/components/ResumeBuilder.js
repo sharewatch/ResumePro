@@ -46,6 +46,19 @@ const ResumeBuilder = () => {
   const [mainTab, setMainTab] = useState('edit');
   const [saveStatus, setSaveStatus] = useState('');
 
+  // Close export menu when clicking outside
+  React.useEffect(() => {
+    const handleClickOutside = (event) => {
+      const menu = document.getElementById('export-menu');
+      const button = event.target.closest('.export-btn');
+      if (menu && !menu.contains(event.target) && !button) {
+        menu.style.display = 'none';
+      }
+    };
+    document.addEventListener('click', handleClickOutside);
+    return () => document.removeEventListener('click', handleClickOutside);
+  }, []);
+
   const handleSave = async () => {
     try {
       await axios.post(`${API}/resumes`, {
