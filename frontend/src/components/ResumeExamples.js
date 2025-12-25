@@ -922,17 +922,36 @@ const ResumeExamples = ({ onUseTemplate }) => {
                 </div>
               </div>
               <div className="example-badges">
-                <Badge variant="secondary">{example.level}</Badge>
-                <Badge variant="outline">{example.category}</Badge>
+                <Badge variant="secondary" className="level-badge">{example.level}</Badge>
+                <Badge variant="outline" className="category-badge">{example.industry}</Badge>
+              </div>
+              <div className="card-overlay">
+                <Button 
+                  className="overlay-btn primary"
+                  onClick={() => onUseTemplate && onUseTemplate(example)}
+                >
+                  Use This Template
+                </Button>
+                <Button 
+                  variant="outline"
+                  className="overlay-btn secondary"
+                  onClick={() => setPreviewExample(example)}
+                >
+                  <Eye size={16} />
+                  Preview
+                </Button>
               </div>
             </div>
 
             <div className="example-content">
-              <h3 className="example-title">{example.title}</h3>
+              <div className="content-header">
+                <h3 className="example-title">{example.title}</h3>
+                <span className="ats-badge">✓ ATS-Friendly</span>
+              </div>
               <p className="example-description">{example.description}</p>
 
               <div className="example-keywords">
-                {example.keywords.map((keyword, index) => (
+                {example.keywords.slice(0, 4).map((keyword, index) => (
                   <span key={index} className="keyword-tag">
                     {keyword}
                   </span>
@@ -946,7 +965,7 @@ const ResumeExamples = ({ onUseTemplate }) => {
                   onClick={() => setPreviewExample(example)}
                 >
                   <Eye size={16} />
-                  View Example
+                  View Full Example
                 </Button>
                 <Button 
                   size="sm"
@@ -964,11 +983,37 @@ const ResumeExamples = ({ onUseTemplate }) => {
       {/* Empty State */}
       {filteredExamples.length === 0 && (
         <div className="empty-state">
-          <Search size={48} />
+          <div className="empty-icon">🔍</div>
           <h3>No examples found</h3>
-          <p>Try adjusting your search or filters</p>
+          <p>Try adjusting your search or filters to find what you're looking for</p>
+          <Button 
+            variant="outline"
+            onClick={() => {
+              setSearchTerm('');
+              setSelectedCategory('All');
+              setSelectedLevel('All');
+            }}
+          >
+            Clear All Filters
+          </Button>
         </div>
       )}
+
+      {/* Bottom CTA Section */}
+      <div className="bottom-cta">
+        <div className="cta-content">
+          <h2>Ready to Build Your Resume?</h2>
+          <p>Choose from our professionally designed templates and create a job-winning resume in minutes.</p>
+          <div className="cta-features">
+            <span>✓ ATS-Optimized Templates</span>
+            <span>✓ AI-Powered Suggestions</span>
+            <span>✓ Multiple Export Formats</span>
+          </div>
+        </div>
+        <Button className="cta-button" size="lg" onClick={() => onUseTemplate && onUseTemplate(resumeExamples[0])}>
+          Start Building Now
+        </Button>
+      </div>
 
       {/* Preview Modal */}
       {previewExample && (
