@@ -725,8 +725,25 @@ const resumeExamples = [
   }
 ];
 
-const categories = ['All', 'Technology', 'Marketing', 'Design', 'Finance', 'HR', 'Sales'];
+const categories = [
+  { id: 'All', label: 'All Industries', icon: '🌐', count: 10 },
+  { id: 'Technology', label: 'Technology', icon: '💻', count: 2 },
+  { id: 'Marketing', label: 'Marketing', icon: '📈', count: 2 },
+  { id: 'Design', label: 'Design', icon: '🎨', count: 1 },
+  { id: 'Finance', label: 'Finance', icon: '💰', count: 1 },
+  { id: 'HR', label: 'Human Resources', icon: '👥', count: 1 },
+  { id: 'Sales', label: 'Sales', icon: '🤝', count: 1 },
+  { id: 'Project Management', label: 'Project Management', icon: '📋', count: 1 },
+];
+
 const levels = ['All', 'Entry', 'Mid-Level', 'Senior'];
+
+const stats = [
+  { value: '50+', label: 'Resume Examples', icon: '📄' },
+  { value: '15+', label: 'Industries Covered', icon: '🏢' },
+  { value: '100%', label: 'ATS-Optimized', icon: '✅' },
+  { value: '2025', label: 'Updated', icon: '🔄' },
+];
 
 const ResumeExamples = ({ onUseTemplate }) => {
   const [searchTerm, setSearchTerm] = useState('');
@@ -736,7 +753,8 @@ const ResumeExamples = ({ onUseTemplate }) => {
 
   const filteredExamples = resumeExamples.filter(example => {
     const matchesSearch = example.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-                         example.description.toLowerCase().includes(searchTerm.toLowerCase());
+                         example.description.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                         example.keywords.some(k => k.toLowerCase().includes(searchTerm.toLowerCase()));
     const matchesCategory = selectedCategory === 'All' || example.industry === selectedCategory;
     const matchesLevel = selectedLevel === 'All' || example.level === selectedLevel;
     
@@ -745,56 +763,98 @@ const ResumeExamples = ({ onUseTemplate }) => {
 
   return (
     <div className="resume-examples">
-      {/* Header */}
-      <div className="examples-header">
-        <div className="examples-header-content">
-          <h1 className="examples-title">Resume Examples Library</h1>
-          <p className="examples-subtitle">
-            Explore 50+ professional resume examples crafted and approved by career specialists
-          </p>
+      {/* Hero Header */}
+      <div className="examples-hero">
+        <div className="hero-badge">
+          <span className="badge-icon">⭐</span>
+          <span>Professionally Crafted</span>
+        </div>
+        <h1 className="examples-title">Resume Examples That Get Jobs</h1>
+        <p className="examples-subtitle">
+          Browse our collection of professionally written resume samples for every industry and experience level. 
+          Each example is ATS-optimized and approved by career specialists.
+        </p>
+        
+        {/* Stats Bar */}
+        <div className="stats-bar">
+          {stats.map((stat, idx) => (
+            <div key={idx} className="stat-item">
+              <span className="stat-icon">{stat.icon}</span>
+              <div className="stat-content">
+                <span className="stat-value">{stat.value}</span>
+                <span className="stat-label">{stat.label}</span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* Category Tabs */}
+      <div className="category-tabs-container">
+        <div className="category-tabs">
+          {categories.map(cat => (
+            <button
+              key={cat.id}
+              className={`category-tab ${selectedCategory === cat.id ? 'active' : ''}`}
+              onClick={() => setSelectedCategory(cat.id)}
+            >
+              <span className="tab-icon">{cat.icon}</span>
+              <span className="tab-label">{cat.label}</span>
+              {cat.id !== 'All' && <span className="tab-count">{cat.count}</span>}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Search and Filters Bar */}
+      <div className="filters-bar">
+        <div className="search-box">
+          <Search size={20} className="search-icon" />
+          <input
+            type="text"
+            placeholder="Search by job title, skill, or keyword..."
+            value={searchTerm}
+            onChange={(e) => setSearchTerm(e.target.value)}
+            className="search-input"
+          />
         </div>
 
-        {/* Search and Filters */}
-        <div className="examples-filters">
-          <div className="search-box">
-            <Search size={20} className="search-icon" />
-            <input
-              type="text"
-              placeholder="Search by role, skill, or keyword..."
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-              className="search-input"
-            />
-          </div>
-
-          <div className="filter-group">
-            <Filter size={18} />
-            <select
-              value={selectedCategory}
-              onChange={(e) => setSelectedCategory(e.target.value)}
-              className="filter-select"
-            >
-              {categories.map(cat => (
-                <option key={cat} value={cat}>{cat}</option>
-              ))}
-            </select>
-
+        <div className="filter-controls">
+          <div className="filter-item">
+            <label>Experience Level</label>
             <select
               value={selectedLevel}
               onChange={(e) => setSelectedLevel(e.target.value)}
               className="filter-select"
             >
               {levels.map(level => (
-                <option key={level} value={level}>{level}</option>
+                <option key={level} value={level}>{level === 'All' ? 'All Levels' : level}</option>
               ))}
             </select>
           </div>
+          
+          <button 
+            className="clear-filters"
+            onClick={() => {
+              setSearchTerm('');
+              setSelectedCategory('All');
+              setSelectedLevel('All');
+            }}
+          >
+            Clear Filters
+          </button>
         </div>
       </div>
 
-      {/* Results Count */}
-      <div className="results-count">
-        Showing {filteredExamples.length} of {resumeExamples.length} examples
+      {/* Results Header */}
+      <div className="results-header">
+        <div className="results-count">
+          <span className="count-number">{filteredExamples.length}</span>
+          <span className="count-text">resume examples found</span>
+        </div>
+        <p className="results-tip">
+          💡 <strong>Tip:</strong> Click "Use This Template" to instantly start building your own resume
+        </p>
       </div>
 
       {/* Examples Grid */}
