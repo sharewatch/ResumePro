@@ -752,22 +752,95 @@
 .empty-state {
   text-align: center;
   padding: 4rem 2rem;
-  color: #9ca3af;
+  max-width: 400px;
+  margin: 0 auto;
 }
 
-.empty-state svg {
-  margin: 0 auto 1rem;
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
 }
 
 .empty-state h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #6b7280;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #374151;
   margin-bottom: 0.5rem;
 }
 
 .empty-state p {
-  color: #9ca3af;
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+}
+
+.empty-state button {
+  background: #f3f4f6 !important;
+  color: #374151 !important;
+  border: none !important;
+}
+
+/* Bottom CTA Section */
+.bottom-cta {
+  background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+  border-radius: 24px;
+  padding: 3rem;
+  margin: 2rem;
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.cta-content {
+  flex: 1;
+  min-width: 280px;
+}
+
+.cta-content h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 0.75rem;
+}
+
+.cta-content p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 1rem;
+  max-width: 500px;
+}
+
+.cta-features {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.cta-features span {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.cta-button {
+  background: white !important;
+  color: #7c3aed !important;
+  border: none !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  padding: 1rem 2rem !important;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2) !important;
+  transition: all 0.3s ease !important;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25) !important;
 }
 
 /* Preview Modal with Frosted Glass */
