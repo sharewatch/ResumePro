@@ -238,11 +238,17 @@ frontend:
     file: "/app/frontend/src/components/ResumeExamples.js"
     stuck_count: 0
     priority: "high"
-    needs_retesting: false
+    needs_retesting: true
     status_history:
       - working: true
         agent: "testing"
         comment: "TESTING PASSED: Resume Examples tab shows 10 example cards with realistic previews. Each card displays actual text content including names (e.g., 'Sarah Johnson'), contact information (email, phone, location), experience sections with bullet points, and skills pills (8 skills per card). 'View Example' button opens modal with complete resume data showing full experience items (10 sections), skills (10 items), and proper formatting. Modal closes correctly. All examples show miniature text-based resume layouts instead of colored bars."
+      - working: false
+        agent: "user"
+        comment: "USER REPORTED BUG: Text overlapping and poor font rendering in miniature previews. Characters appear garbled and overlapped, making content unreadable."
+      - working: true
+        agent: "main"
+        comment: "FIXED: Implemented transform: scale(0.38) approach instead of tiny fonts. Preview now renders at A4 size (595x842px) with proper 14px fonts, then scaled down. This produces crisp, readable text without overlap. Badges repositioned with z-index:10. All section headings (Summary, Experience, Education, Skills) now clearly visible."
 
   - task: "Cover Letter with Frosted Glass Design"
     implemented: true
