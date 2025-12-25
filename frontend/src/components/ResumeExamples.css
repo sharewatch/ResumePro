@@ -823,8 +823,10 @@
   transform: scale(0.38);
   transform-origin: top left;
   position: absolute;
-  top: 0;
-  left: 0;
+  top: 48px; /* Offset for badges */
+  left: 12px;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
 }
 
 .resume-photo {
