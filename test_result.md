@@ -270,11 +270,10 @@ metadata:
 
 test_plan:
   current_focus:
-    - "All major UI components tested and working"
-  stuck_tasks:
-    - "Resume Parse endpoint - needs Emergent LLM key validation"
-  test_all: true
-  test_priority: "completed"
+    - "Resume Examples text rendering fix verification"
+  stuck_tasks: []
+  test_all: false
+  test_priority: "high_first"
 
 agent_communication:
   - agent: "main"
@@ -287,3 +286,5 @@ agent_communication:
     message: "UI/UX Polish Complete: Fixed font consistency across ALL components (ResumeBuilder, ResumeEditor, ResumeScore, CoverLetter, ResumeImport, BulkSkillsImport, AIAssistant, ExportDialog, TemplateCustomizer). Added missing shadcn/ui CSS variables for proper popover/dropdown backgrounds. Fixed CSS syntax errors in ResumeImport and BulkSkillsImport. All pages now use consistent system font stack. Export dialog has proper backdrop overlay. Template Customizer dropdown now has white background and proper styling. All content properly centered."
   - agent: "testing"
     message: "COMPREHENSIVE UI TESTING COMPLETED: Tested all major functionality requested. ✅ WORKING: Landing page with pastel gradient background, all navigation (home logo, tabs, buttons), Save button correctly removed from header, all main tabs functional, Edit Content welcome section with third-level menu (Template/Personal/Summary tabs), Resume Examples with realistic previews showing actual text (names, contact info, experience bullets, skills pills), View Example modal with complete resume data, frosted glass design elements across tabs (14+ elements in Customise, 13+ in Cover Letter, 27+ in Edit Content). ❌ MINOR ISSUE: Cover Letter tab missing dedicated Job Details section (only general editor sections found). All core functionality working as expected."
+  - agent: "main"
+    message: "P0 BUG FIX COMPLETE: Fixed text overlapping issue in Resume Examples miniature previews. Changed from tiny font approach (4-8px) to transform:scale() approach. Now renders at A4 size with proper 14px fonts then scales down to 38%. Text is now crisp and readable. All sections visible: name, title, contact, summary, experience, education, skills. Badges repositioned with z-index. Verified Template Selector unaffected."
