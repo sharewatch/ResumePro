@@ -966,21 +966,21 @@
 /* Style Variations */
 .realistic-resume-preview.style-1 .resume-header-section {
   background: linear-gradient(135deg, #ffeef8 0%, #e0f2fe 100%);
-  margin: -0.75rem -0.75rem 0.5rem;
-  padding: 0.6rem 0.75rem;
-  border-bottom: 2px solid #a8edea;
+  margin: -40px -40px 16px;
+  padding: 20px 40px;
+  border-bottom: 3px solid #a8edea;
 }
 
 .realistic-resume-preview.style-2 .section-heading {
   color: #7c3aed;
-  border-bottom: 1.5px solid #c4b5fd;
-  padding-bottom: 0.1rem;
+  border-bottom: 2px solid #c4b5fd;
+  padding-bottom: 4px;
 }
 
 .realistic-resume-preview.style-3 {
   display: grid;
-  grid-template-columns: 50px 1fr;
-  gap: 0.5rem;
+  grid-template-columns: 140px 1fr;
+  gap: 16px;
   padding: 0;
 }
 
@@ -988,7 +988,7 @@
   grid-column: 1;
   grid-row: 1;
   float: none;
-  margin: 0.5rem auto;
+  margin: 16px auto;
 }
 
 .realistic-resume-preview.style-3 .resume-header-section {
@@ -996,27 +996,34 @@
   grid-column: 1;
   grid-row: 1 / 4;
   margin: 0;
-  padding: 0.75rem 0.4rem;
-  border-right: 2px solid #ffb3d9;
+  padding: 24px 12px;
+  border-right: 3px solid #ffb3d9;
   border-bottom: none;
 }
 
 .realistic-resume-preview.style-3 .resume-name,
 .realistic-resume-preview.style-3 .resume-title {
   text-align: center;
+  font-size: 18px;
+}
+
+.realistic-resume-preview.style-3 .resume-title {
+  font-size: 12px;
 }
 
 .realistic-resume-preview.style-3 .resume-contact {
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 4px;
+  font-size: 9px;
 }
 
 .realistic-resume-preview.style-3 .resume-section {
   grid-column: 2;
+  padding-right: 24px;
 }
 
 .realistic-resume-preview.style-3 .resume-section:first-of-type {
-  padding-top: 0.5rem;
+  padding-top: 20px;
 }
 
 .realistic-resume-preview.style-4 .resume-name {
@@ -1025,7 +1032,7 @@
 
 .realistic-resume-preview.style-4 .section-heading {
   background: #f3f4f6;
-  padding: 0.15rem 0.3rem;
+  padding: 4px 8px;
   border-radius: 4px;
 }
 
