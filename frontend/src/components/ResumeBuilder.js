@@ -136,7 +136,7 @@ const ResumeBuilder = () => {
                 }} 
               />
             </Button>
-            <div className="header-title-section">
+            <div className="header-title-section" onClick={() => navigate('/')} style={{ cursor: 'pointer' }}>
               <h1 className="header-title">Resume Builder Pro</h1>
               <Badge variant="secondary" className="beta-badge">AI-Powered</Badge>
             </div>
