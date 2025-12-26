@@ -156,7 +156,7 @@ const ResumeBuilder = () => {
               className={showAIPanel ? 'ai-btn active' : 'ai-btn'}
             >
               <Sparkles size={16} />
-              AI Assistant
+              Jobspec AI Assistant
             </Button>
             <Button 
               onClick={handleExport}

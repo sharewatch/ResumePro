@@ -65,7 +65,7 @@ const AIAssistant = ({ resumeData, onClose }) => {
         <div className="ai-title-section">
           <Target className="ai-icon" size={24} />
           <div>
-            <h2 className="ai-title">AI Assistant</h2>
+            <h2 className="ai-title">Jobspec AI Assistant</h2>
             <p className="ai-subtitle">Optimise for ATS & Impact</p>
           </div>
         </div>
@@ -101,14 +101,14 @@ const AIAssistant = ({ resumeData, onClose }) => {
                   disabled={!jobDescription || isAnalyzing}
                   className="analyze-btn"
                 >
-                  {isAnalyzing ? 'Analyzing...' : 'Analyze Match'}
+                  {isAnalyzing ? 'Analysing...' : 'Analyse Match'}
                 </Button>
                 <Button
                   variant="outline"
                   size="sm"
                   onClick={loadSampleJD}
                 >
-                  Load Sample
+                  Load Sample Jobspec
                 </Button>
               </div>
             </div>
