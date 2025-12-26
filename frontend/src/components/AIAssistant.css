@@ -140,24 +140,41 @@
 
 .jd-actions button {
   font-size: 0.9375rem !important;
-  font-weight: 500 !important;
+  font-weight: 600 !important;
   padding: 0.625rem 1.25rem !important;
+  border-radius: 10px !important;
 }
 
 .analyze-btn {
   flex: 1;
-  background: #1e40af;
-  color: white;
+  background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%) !important;
+  color: white !important;
+  border: none !important;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3) !important;
 }
 
 .analyze-btn:hover {
-  background: #1e3a8a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.4) !important;
 }
 
 .analyze-btn:disabled {
   opacity: 0.5;
+}
+
+/* Load Sample Jobspec button - Pastel */
+.jd-actions button[class*="outline"] {
+  background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%) !important;
+  color: #7c3aed !important;
+  border: 2px solid #c4b5fd !important;
+}
+
+.jd-actions button[class*="outline"]:hover {
+  background: linear-gradient(135deg, #fbcfe8 0%, #c4b5fd 100%) !important;
+  transform: translateY(-2px);
+}
   cursor: not-allowed;
 }
 
