@@ -225,6 +225,9 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
             
             <div className="template-preview">
               <div className="template-preview-inner">
+                {/* Sidebar Template - Featured */}
+                {template.id === 'sidebar' && <SidebarTemplate colorScheme="teal" />}
+                
                 {/* Smart Template - Featured */}
                 {template.id === 'smart' && <SmartTemplate colorScheme="blue" />}
                 
