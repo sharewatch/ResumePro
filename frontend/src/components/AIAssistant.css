@@ -425,15 +425,18 @@
 }
 
 .goto-ats-btn {
-  background: white !important;
-  color: #1e40af !important;
-  border: 2px solid #3b82f6 !important;
+  background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%) !important;
+  color: #7c3aed !important;
+  border: 2px solid #c4b5fd !important;
   font-weight: 600 !important;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 10px !important;
 }
 
 .goto-ats-btn:hover {
-  background: #1e40af !important;
-  color: white !important;
+  background: linear-gradient(135deg, #fbcfe8 0%, #c4b5fd 100%) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.2) !important;
 }
 
 /* Impact No Suggestions */
