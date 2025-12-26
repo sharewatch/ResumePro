@@ -12,7 +12,7 @@ const Landing = () => {
       {/* Header */}
       <header className="landing-header">
         <div className="header-container">
-          <div className="logo-section">
+          <div className="logo-section" onClick={() => navigate('/')} style={{ cursor: 'pointer' }}>
             <img 
               src="/recruitment_logo.jpg" 
               alt="Resume Builder Pro" 
