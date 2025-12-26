@@ -225,6 +225,8 @@
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2) !important;
   padding: 0.5rem !important;
   z-index: 9999 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
 }
 
 [data-radix-select-viewport] {
@@ -241,6 +243,8 @@
   transition: all 0.15s !important;
   color: #1f2937 !important;
   font-size: 0.9375rem !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
 }
 
 [data-radix-select-item]:hover,
@@ -257,6 +261,16 @@
 
 [data-radix-select-item] span {
   color: inherit !important;
+  font-family: inherit !important;
+}
+
+/* Select Trigger Button - Font Consistency */
+[data-radix-select-trigger],
+[data-radix-select-trigger] span,
+.form-field button[role="combobox"],
+.form-field button[role="combobox"] span {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif !important;
 }
 
 /* Responsive */
