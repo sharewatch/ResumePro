@@ -171,18 +171,20 @@ const ResumeBuilder = () => {
 
       {/* Main Navigation */}
       <div className="main-navigation">
-        <div className="stepping-stones-label">Stepping Stones</div>
         <Tabs value={mainTab} onValueChange={setMainTab} className="main-tabs">
           <TabsList>
-            <TabsTrigger value="edit">Edit Your Content</TabsTrigger>
-            <TabsTrigger value="customize">Customise Font etc</TabsTrigger>
-            <TabsTrigger value="preview">Preview</TabsTrigger>
-            <TabsTrigger value="score">Score & Analytics</TabsTrigger>
-            <TabsTrigger value="cover-letter">Cover Letter</TabsTrigger>
-            <TabsTrigger value="examples">
-              <BookOpen size={16} />
-              Resume Examples
-            </TabsTrigger>
+            <span className="stepping-stones-label">Stepping Stones</span>
+            <div className="tabs-buttons">
+              <TabsTrigger value="edit">Edit Your Content</TabsTrigger>
+              <TabsTrigger value="customize">Customise Font etc</TabsTrigger>
+              <TabsTrigger value="preview">Preview</TabsTrigger>
+              <TabsTrigger value="score">Score & Analytics</TabsTrigger>
+              <TabsTrigger value="cover-letter">Cover Letter</TabsTrigger>
+              <TabsTrigger value="examples">
+                <BookOpen size={16} />
+                Resume Examples
+              </TabsTrigger>
+            </div>
           </TabsList>
         </Tabs>
       </div>
