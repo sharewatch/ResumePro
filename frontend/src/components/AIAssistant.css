@@ -188,8 +188,6 @@
   background: linear-gradient(135deg, #fbcfe8 0%, #c4b5fd 100%) !important;
   transform: translateY(-2px);
 }
-  cursor: not-allowed;
-}
 
 /* Analysis Results */
 .analysis-results {
