@@ -44,7 +44,7 @@ const resumeExamples = [
           highlights: [
             'Launched 3 major features increasing customer retention by 25%',
             'Collaborated with engineering team of 10 to deliver products on time',
-            'Analyzed user data to identify opportunities, driving 15% revenue growth',
+            'Analysed user data to identify opportunities, driving 15% revenue growth',
             'Facilitated sprint planning and retrospectives for agile team'
           ]
         },
@@ -118,7 +118,7 @@ const resumeExamples = [
             'Built RESTful APIs using Node.js and Express, processing 50K requests/day',
             'Implemented automated testing achieving 85% code coverage',
             'Collaborated with designers to create pixel-perfect UI implementations',
-            'Optimized database queries reducing response time by 40%'
+            'Optimised database queries reducing response time by 40%'
           ]
         },
         {
@@ -184,7 +184,7 @@ const resumeExamples = [
             'Developed content strategy generating 100K monthly website visitors',
             'Managed PPC campaigns with €200K budget, achieving 4:1 ROAS',
             'Created email marketing campaigns with 25% average open rate',
-            'Analyzed campaign performance using Google Analytics and Tableau',
+            'Analysed campaign performance using Google Analytics and Tableau',
             'Collaborated with sales team to create qualified lead pipeline'
           ]
         },
@@ -242,7 +242,7 @@ const resumeExamples = [
           period: '2019 - Present',
           highlights: [
             'Built ML models improving prediction accuracy by 35%, saving €2M annually',
-            'Analyzed datasets with 10M+ records using Python, SQL, and Spark',
+            'Analysed datasets with 10M+ records using Python, SQL, and Spark',
             'Presented insights and recommendations to C-level executives monthly',
             'Led team of 4 data scientists on customer churn prediction project',
             'Developed automated reporting dashboards using Tableau and PowerBI'
@@ -268,7 +268,7 @@ const resumeExamples = [
           period: '2016 - 2017',
           highlights: [
             'Created SQL queries and reports for business stakeholders',
-            'Analyzed customer behavior data to identify trends',
+            'Analysed customer behaviour data to identify trends',
             'Built dashboards using Excel and Tableau',
             'Supported senior data scientists with data cleaning and preparation'
           ]
@@ -390,7 +390,7 @@ const resumeExamples = [
             'Created financial models for €50M+ capital investment projects',
             'Improved forecasting accuracy by 25% through enhanced methodologies',
             'Generated monthly financial reports for senior management review',
-            'Analyzed variance between actual and budgeted performance',
+            'Analysed variance between actual and budgeted performance',
             'Supported M&A due diligence for 3 acquisition targets'
           ]
         },
