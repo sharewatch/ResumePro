@@ -210,6 +210,9 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
             
             <div className="template-preview">
               <div className="template-preview-inner">
+                {/* Smart Template - Featured */}
+                {template.id === 'smart' && <SmartTemplate colorScheme="blue" />}
+                
                 {/* Professional Templates */}
                 {template.id === 'professional' && <ProfessionalPeter colorScheme="navy" />}
                 {template.id === 'executive' && <ProfessionalDermot colorScheme="charcoal" />}
