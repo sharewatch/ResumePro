@@ -742,7 +742,7 @@ const stats = [
   { value: '50+', label: 'Resume Examples', icon: '📄' },
   { value: '15+', label: 'Industries Covered', icon: '🏢' },
   { value: '100%', label: 'ATS-Optimized', icon: '✅' },
-  { value: '2025', label: 'Updated', icon: '🔄' },
+  { value: '2026', label: 'Updated', icon: '🔄' },
 ];
 
 const ResumeExamples = ({ onUseTemplate }) => {
