@@ -135,7 +135,7 @@ const ResumeScore = ({ resumeData }) => {
     // Action verbs
     const actionVerbs = ['led', 'managed', 'developed', 'created', 'designed', 'implemented', 
       'improved', 'increased', 'launched', 'achieved', 'delivered', 'built', 'established',
-      'coordinated', 'optimized', 'streamlined', 'collaborated', 'analyzed', 'spearheaded'];
+      'coordinated', 'optimised', 'streamlined', 'collaborated', 'analysed', 'spearheaded'];
     
     const foundActionVerbs = actionVerbs.filter(verb => text.includes(verb));
 

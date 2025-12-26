@@ -420,7 +420,7 @@ export const SimpleLiliMai = ({ colorScheme = 'warm' }) => (
     <div className="main">
       <div className="section">
         <h2 className={`section-title ${colorScheme}`}>Summary</h2>
-        <p className="summary">Organized and detail-oriented administrative professional with 4 years of experience supporting executive teams. Skilled in office management, scheduling, and communications.</p>
+        <p className="summary">Organised and detail-oriented administrative professional with 4 years of experience supporting executive teams. Skilled in office management, scheduling, and communications.</p>
       </div>
       <div className="section">
         <h2 className={`section-title ${colorScheme}`}>Experience</h2>
