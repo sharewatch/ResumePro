@@ -380,6 +380,16 @@
 
 .apply-btn {
   width: 100%;
+  background: linear-gradient(135deg, #a7f3d0 0%, #6ee7b7 100%) !important;
+  color: #065f46 !important;
+  border: 2px solid #34d399 !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+}
+
+.apply-btn:hover {
+  background: linear-gradient(135deg, #6ee7b7 0%, #34d399 100%) !important;
+  transform: translateY(-1px);
 }
 
 /* Empty State */
