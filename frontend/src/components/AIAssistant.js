@@ -196,7 +196,28 @@ const AIAssistant = ({ resumeData, onClose }) => {
                 </div>
               </div>
 
-              {analysis && analysis.impactOpportunities.length > 0 ? (
+              {!analysis ? (
+                <div className="impact-instruction">
+                  <div className="instruction-icon">📋</div>
+                  <h4>How to get Impact Suggestions</h4>
+                  <ol className="instruction-steps">
+                    <li>Go to the <strong>ATS Score</strong> tab</li>
+                    <li>Paste your target job description</li>
+                    <li>Click <strong>Analyse Match</strong></li>
+                    <li>Return here to see personalised impact suggestions</li>
+                  </ol>
+                  <Button 
+                    variant="outline" 
+                    onClick={() => {
+                      const tabsList = document.querySelector('[value="ats"]');
+                      if (tabsList) tabsList.click();
+                    }}
+                    className="goto-ats-btn"
+                  >
+                    Go to ATS Score Tab
+                  </Button>
+                </div>
+              ) : analysis.impactOpportunities && analysis.impactOpportunities.length > 0 ? (
                 <div className="impact-opportunities">
                   {analysis.impactOpportunities.map((opp, idx) => (
                     <Card key={idx} className="impact-card">
@@ -211,9 +232,10 @@ const AIAssistant = ({ resumeData, onClose }) => {
                   ))}
                 </div>
               ) : (
-                <div className="empty-state">
-                  <AlertCircle size={32} className="empty-icon" />
-                  <p>Analyze your resume with a job description first to get personalized impact suggestions.</p>
+                <div className="impact-no-suggestions">
+                  <CheckCircle2 size={32} className="success-icon" />
+                  <h4>Great job!</h4>
+                  <p>Your resume already has strong, impactful statements. No additional suggestions at this time.</p>
                 </div>
               )}
             </div>
