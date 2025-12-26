@@ -214,7 +214,7 @@ const AIAssistant = ({ resumeData, onClose }) => {
                     }}
                     className="goto-ats-btn"
                   >
-                    Go to ATS Score Tab
+                    Impact Statements
                   </Button>
                 </div>
               ) : analysis.impactOpportunities && analysis.impactOpportunities.length > 0 ? (
