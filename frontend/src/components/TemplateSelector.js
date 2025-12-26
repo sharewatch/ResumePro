@@ -10,12 +10,23 @@ import {
   CreativeLillian, 
   CreativeBrian,
   SimpleAaron,
-  SimpleLiliMai
+  SimpleLiliMai,
+  SmartTemplate
 } from './TemplateGallery';
 import './TemplateSelector.css';
 import './TemplatePreviewStyles.css';
 
 const templates = [
+  {
+    id: 'smart',
+    name: 'Smart',
+    category: 'Most Popular',
+    description: 'Clean, professional layout with coloured accents. Perfect for all industries.',
+    color: '#1e40af',
+    layout: 'single-column',
+    preview: '/templates/smart.svg',
+    featured: true
+  },
   {
     id: 'professional',
     name: 'Professional',
