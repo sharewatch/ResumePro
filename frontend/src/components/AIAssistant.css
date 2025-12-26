@@ -368,6 +368,84 @@
   opacity: 0.5;
 }
 
+/* Impact Instruction Styles */
+.impact-instruction {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 2px solid #3b82f6;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.impact-instruction .instruction-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.impact-instruction h4 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1e40af;
+  margin: 0 0 1rem 0;
+}
+
+.instruction-steps {
+  text-align: left;
+  margin: 0 auto 1.5rem;
+  padding-left: 1.5rem;
+  max-width: 300px;
+}
+
+.instruction-steps li {
+  margin-bottom: 0.75rem;
+  color: #374151;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.instruction-steps li strong {
+  color: #1e40af;
+}
+
+.goto-ats-btn {
+  background: white !important;
+  color: #1e40af !important;
+  border: 2px solid #3b82f6 !important;
+  font-weight: 600 !important;
+}
+
+.goto-ats-btn:hover {
+  background: #1e40af !important;
+  color: white !important;
+}
+
+/* Impact No Suggestions */
+.impact-no-suggestions {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border: 2px solid #22c55e;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.impact-no-suggestions .success-icon {
+  color: #22c55e;
+  margin-bottom: 0.75rem;
+}
+
+.impact-no-suggestions h4 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin: 0 0 0.5rem 0;
+}
+
+.impact-no-suggestions p {
+  color: #374151;
+  font-size: 0.9375rem;
+  margin: 0;
+}
+
 /* Responsive */
 @media (max-width: 1200px) {
   .ai-content {
