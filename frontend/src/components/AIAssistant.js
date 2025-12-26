@@ -206,16 +206,6 @@ const AIAssistant = ({ resumeData, onClose }) => {
                     <li>Click <strong>Analyse Match</strong></li>
                     <li>Return here to see personalised impact suggestions</li>
                   </ol>
-                  <Button 
-                    variant="outline" 
-                    onClick={() => {
-                      const tabsList = document.querySelector('[value="ats"]');
-                      if (tabsList) tabsList.click();
-                    }}
-                    className="goto-ats-btn"
-                  >
-                    Impact Statements
-                  </Button>
                 </div>
               ) : analysis.impactOpportunities && analysis.impactOpportunities.length > 0 ? (
                 <div className="impact-opportunities">
