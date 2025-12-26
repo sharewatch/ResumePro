@@ -154,9 +154,18 @@
 /* Main Navigation - Centered */
 .main-navigation {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
   padding: 1rem 2rem 0;
   background: transparent;
+}
+
+.stepping-stones-label {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.75rem;
+  text-align: center;
 }
 
 .main-navigation .main-tabs {
