@@ -176,7 +176,7 @@ const templates = [
   }
 ];
 
-const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
+const TemplateSelector = ({ selectedTemplate, onSelectTemplate, resumeData }) => {
   const categories = ['All', ...new Set(templates.map(t => t.category))];
   const [activeCategory, setActiveCategory] = React.useState('All');
 
