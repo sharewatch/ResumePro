@@ -719,13 +719,51 @@ async def export_pdf(request: ExportRequest):
     
     data = request.resumeData
     
-    story.append(Paragraph(data.personalInfo.fullName, title_style))
-    story.append(Spacer(1, 6))
+    # Handle photo if present
+    if data.personalInfo.photo and data.personalInfo.photo.startswith('data:image'):
+        try:
+            # Extract base64 data from data URL
+            photo_data = data.personalInfo.photo.split(',')[1]
+            photo_bytes = base64.b64decode(photo_data)
+            photo_buffer = io.BytesIO(photo_bytes)
+            
+            # Create image with specified size
+            photo_img = Image(photo_buffer, width=1*inch, height=1*inch)
+            
+            # Create a table to place photo next to name
+            name_para = Paragraph(data.personalInfo.fullName, title_style)
+            contact_text = f"{data.personalInfo.email} | {data.personalInfo.phone}"
+            if data.personalInfo.location:
+                contact_text += f" | {data.personalInfo.location}"
+            contact_para = Paragraph(contact_text, styles['Normal'])
+            
+            # Table with photo on left, name/contact on right
+            header_table = Table([
+                [photo_img, [name_para, Spacer(1, 6), contact_para]]
+            ], colWidths=[1.2*inch, 5.5*inch])
+            header_table.setStyle(TableStyle([
+                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
+                ('LEFTPADDING', (0, 0), (-1, -1), 0),
+                ('RIGHTPADDING', (0, 0), (-1, -1), 0),
+            ]))
+            story.append(header_table)
+        except Exception as e:
+            # If photo processing fails, fall back to text-only header
+            logging.error(f"Photo processing error: {e}")
+            story.append(Paragraph(data.personalInfo.fullName, title_style))
+            story.append(Spacer(1, 6))
+            contact_text = f"{data.personalInfo.email} | {data.personalInfo.phone}"
+            if data.personalInfo.location:
+                contact_text += f" | {data.personalInfo.location}"
+            story.append(Paragraph(contact_text, styles['Normal']))
+    else:
+        story.append(Paragraph(data.personalInfo.fullName, title_style))
+        story.append(Spacer(1, 6))
+        contact_text = f"{data.personalInfo.email} | {data.personalInfo.phone}"
+        if data.personalInfo.location:
+            contact_text += f" | {data.personalInfo.location}"
+        story.append(Paragraph(contact_text, styles['Normal']))
     
-    contact_text = f"{data.personalInfo.email} | {data.personalInfo.phone}"
-    if data.personalInfo.location:
-        contact_text += f" | {data.personalInfo.location}"
-    story.append(Paragraph(contact_text, styles['Normal']))
     story.append(Spacer(1, 12))
     
     if data.summary:
