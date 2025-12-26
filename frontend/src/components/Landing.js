@@ -150,7 +150,7 @@ const Landing = () => {
 
       {/* Footer */}
       <footer className="landing-footer">
-        <p>&copy; 2024 Resume Builder Pro. All rights reserved.</p>
+        <p>&copy; 2026 Resume Builder Pro. All rights reserved.</p>
       </footer>
     </div>
   );
