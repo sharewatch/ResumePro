@@ -178,6 +178,14 @@
   color: #1f2937;
   text-align: center;
   letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.tabs-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 /* Modern Tabs with Pastel Colors */
