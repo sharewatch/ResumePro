@@ -10,10 +10,31 @@
   font-family: inherit !important;
 }
 
-/* Ensure dialog overlay is visible */
+/* Force dialog visibility */
+[data-radix-dialog-portal] {
+  position: fixed !important;
+  z-index: 9999 !important;
+}
+
 [data-radix-dialog-overlay] {
+  position: fixed !important;
+  inset: 0 !important;
   z-index: 9998 !important;
   background: rgba(0, 0, 0, 0.5) !important;
+}
+
+[data-radix-dialog-content] {
+  position: fixed !important;
+  left: 50% !important;
+  top: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 9999 !important;
+  background: white !important;
+  border-radius: 12px !important;
+  padding: 24px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+  max-width: 700px !important;
+  width: 90% !important;
 }
 
 .export-title {
