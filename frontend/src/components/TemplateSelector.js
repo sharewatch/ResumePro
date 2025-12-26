@@ -217,6 +217,9 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
             {template.featured && (
               <div className="featured-badge">Most Popular</div>
             )}
+            {template.newTemplate && (
+              <div className="new-badge">New</div>
+            )}
             {selectedTemplate === template.id && (
               <div className="selected-badge">
                 <Check size={16} />
