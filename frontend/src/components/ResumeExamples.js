@@ -627,7 +627,7 @@ const resumeExamples = [
           period: '2014 - 2016',
           highlights: [
             'Supported senior PMs on software development projects',
-            'Organized project meetings and maintained documentation',
+            'Organised project meetings and maintained documentation',
             'Tracked project milestones and deliverables',
             'Coordinated with development teams on sprint planning'
           ]
@@ -680,7 +680,7 @@ const resumeExamples = [
           period: '2021 - Present',
           highlights: [
             'Published 200+ articles generating 500K+ monthly page views',
-            'Improved organic traffic by 120% through SEO-optimized content',
+            'Improved organic traffic by 120% through SEO-optimised content',
             'Created content for 20+ clients across tech, finance, and healthcare',
             'Developed content calendars and editorial strategies',
             'Managed WordPress websites and published content directly'
@@ -741,7 +741,7 @@ const levels = ['All', 'Entry', 'Mid-Level', 'Senior'];
 const stats = [
   { value: '50+', label: 'Resume Examples', icon: '📄' },
   { value: '15+', label: 'Industries Covered', icon: '🏢' },
-  { value: '100%', label: 'ATS-Optimized', icon: '✅' },
+  { value: '100%', label: 'ATS-Optimised', icon: '✅' },
   { value: '2026', label: 'Updated', icon: '🔄' },
 ];
 
@@ -772,7 +772,7 @@ const ResumeExamples = ({ onUseTemplate }) => {
         <h1 className="examples-title">Resume Examples That Get Jobs</h1>
         <p className="examples-subtitle">
           Browse our collection of professionally written resume samples for every industry and experience level. 
-          Each example is ATS-optimized and approved by career specialists.
+          Each example is ATS-optimised and approved by career specialists.
         </p>
         
         {/* Stats Bar */}
@@ -1005,7 +1005,7 @@ const ResumeExamples = ({ onUseTemplate }) => {
           <h2>Ready to Build Your Resume?</h2>
           <p>Choose from our professionally designed templates and create a job-winning resume in minutes.</p>
           <div className="cta-features">
-            <span>✓ ATS-Optimized Templates</span>
+            <span>✓ ATS-Optimised Templates</span>
             <span>✓ AI-Powered Suggestions</span>
             <span>✓ Multiple Export Formats</span>
           </div>
