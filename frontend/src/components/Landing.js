@@ -45,7 +45,7 @@ const Landing = () => {
           </h1>
           
           <p className="hero-subtitle">
-            Build professional, ATS-optimized resumes with AI assistance. Choose from 15+ templates,
+            Build professional, ATS-optimised resumes with AI assistance. Choose from 15+ templates,
             get instant feedback, and land your dream job faster.
           </p>
 

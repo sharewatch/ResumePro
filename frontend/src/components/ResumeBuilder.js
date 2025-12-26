@@ -194,7 +194,7 @@ const ResumeBuilder = () => {
           <div className="welcome-section">
             <h1 className="welcome-title">Build Your Professional Resume in Minutes</h1>
             <p className="welcome-subtitle">
-              Create an ATS-optimized resume with AI-powered assistance, choose from professional templates, and land your dream job faster
+              Create an ATS-optimised resume with AI-powered assistance, choose from professional templates, and land your dream job faster
             </p>
             
             <div className="welcome-features">

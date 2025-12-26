@@ -56,7 +56,7 @@ const ExportDialog = ({ resumeData, template, onClose }) => {
             Export Resume
           </DialogTitle>
           <DialogDescription>
-            Choose your preferred format. Your resume will be optimized for ATS compatibility.
+            Choose your preferred format. Your resume will be optimised for ATS compatibility.
           </DialogDescription>
         </DialogHeader>
 
