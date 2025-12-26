@@ -456,3 +456,122 @@ export const SimpleLiliMai = ({ colorScheme = 'warm' }) => (
     </div>
   </div>
 );
+
+// Smart Template - Inspired by MyPerfectCV
+export const SmartTemplate = ({ colorScheme = 'blue' }) => {
+  const colors = {
+    blue: { primary: '#1e40af', secondary: '#3b82f6', accent: '#dbeafe', text: '#1f2937' },
+    green: { primary: '#166534', secondary: '#22c55e', accent: '#dcfce7', text: '#1f2937' },
+    purple: { primary: '#7c3aed', secondary: '#a78bfa', accent: '#ede9fe', text: '#1f2937' },
+    red: { primary: '#dc2626', secondary: '#f87171', accent: '#fee2e2', text: '#1f2937' }
+  };
+  const c = colors[colorScheme] || colors.blue;
+  
+  return (
+    <div className="resume-smart" style={{ fontFamily: "'Inter', 'Segoe UI', sans-serif", fontSize: '14px', color: c.text, background: 'white', padding: '40px', minHeight: '100%' }}>
+      {/* Header with name and title */}
+      <div style={{ borderBottom: `3px solid ${c.primary}`, paddingBottom: '20px', marginBottom: '24px' }}>
+        <h1 style={{ fontSize: '32px', fontWeight: 700, color: c.primary, margin: 0, letterSpacing: '-0.5px' }}>
+          Conor McCarthy
+        </h1>
+        <div style={{ fontSize: '18px', fontWeight: 500, color: c.secondary, marginTop: '4px', textTransform: 'uppercase', letterSpacing: '1px' }}>
+          Senior Care Assistant
+        </div>
+        <div style={{ display: 'flex', gap: '24px', marginTop: '12px', fontSize: '13px', color: '#6b7280' }}>
+          <span>📍 Dublin, Ireland</span>
+          <span>📞 +353 87 123 4567</span>
+          <span>✉️ conor.mccarthy@email.ie</span>
+        </div>
+      </div>
+      
+      {/* Professional Summary */}
+      <div style={{ marginBottom: '24px' }}>
+        <h2 style={{ fontSize: '14px', fontWeight: 700, color: c.primary, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', borderBottom: `2px solid ${c.accent}`, paddingBottom: '6px' }}>
+          Professional Summary
+        </h2>
+        <p style={{ lineHeight: 1.6, margin: 0, color: '#374151' }}>
+          Motivated Care Assistant with 10 years of experience in the Care industry. Offering expertise in person-centred care, implementation and monitoring of individual care plans and management of resident assessments. Energetic self-starter and team builder able to navigate high-stress situations.
+        </p>
+      </div>
+      
+      {/* Work History */}
+      <div style={{ marginBottom: '24px' }}>
+        <h2 style={{ fontSize: '14px', fontWeight: 700, color: c.primary, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', borderBottom: `2px solid ${c.accent}`, paddingBottom: '6px' }}>
+          Work History
+        </h2>
+        
+        <div style={{ marginBottom: '16px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+            <div>
+              <div style={{ fontSize: '15px', fontWeight: 700, color: c.text }}>Senior Care Assistant</div>
+              <div style={{ fontSize: '14px', color: c.secondary, fontWeight: 500 }}>Private Care Home — Dublin</div>
+            </div>
+            <div style={{ fontSize: '13px', color: '#6b7280', textAlign: 'right' }}>07/2014 — Current</div>
+          </div>
+          <ul style={{ margin: '8px 0 0 0', paddingLeft: '20px', lineHeight: 1.7 }}>
+            <li>Met with patients and families to discuss care and plan of action for future</li>
+            <li>Implemented new team onboarding programme, reducing training time from four weeks to two</li>
+            <li>Administered all necessary medications as directed by care plan</li>
+          </ul>
+        </div>
+        
+        <div style={{ marginBottom: '16px' }}>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
+            <div>
+              <div style={{ fontSize: '15px', fontWeight: 700, color: c.text }}>Care Assistant</div>
+              <div style={{ fontSize: '14px', color: c.secondary, fontWeight: 500 }}>Ideal Care Homes — Dublin</div>
+            </div>
+            <div style={{ fontSize: '13px', color: '#6b7280', textAlign: 'right' }}>09/2010 — 06/2014</div>
+          </div>
+          <ul style={{ margin: '8px 0 0 0', paddingLeft: '20px', lineHeight: 1.7 }}>
+            <li>Charted daily information such as mood changes, mobility activity, eating percentages</li>
+            <li>Developed strong and trusting rapport with each client to facilitate best care possible</li>
+          </ul>
+        </div>
+      </div>
+      
+      {/* Two column layout for Education and Skills */}
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '32px' }}>
+        <div>
+          <h2 style={{ fontSize: '14px', fontWeight: 700, color: c.primary, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', borderBottom: `2px solid ${c.accent}`, paddingBottom: '6px' }}>
+            Education
+          </h2>
+          <div style={{ marginBottom: '12px' }}>
+            <div style={{ fontSize: '14px', fontWeight: 600 }}>NVQ Level 3: Health And Social Care</div>
+            <div style={{ fontSize: '13px', color: c.secondary }}>Dublin College — 2013</div>
+          </div>
+          <div>
+            <div style={{ fontSize: '14px', fontWeight: 600 }}>NVQ Level 2: Health And Social Care</div>
+            <div style={{ fontSize: '13px', color: c.secondary }}>Dublin College — 2008</div>
+          </div>
+        </div>
+        
+        <div>
+          <h2 style={{ fontSize: '14px', fontWeight: 700, color: c.primary, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', borderBottom: `2px solid ${c.accent}`, paddingBottom: '6px' }}>
+            Skills
+          </h2>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6px', fontSize: '13px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ color: c.primary }}>●</span> Strong verbal communication
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ color: c.primary }}>●</span> Risk management
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ color: c.primary }}>●</span> Attention to detail
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ color: c.primary }}>●</span> Client safety & First Aid
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ color: c.primary }}>●</span> Care plan management
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <span style={{ color: c.primary }}>●</span> Compassionate care
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
