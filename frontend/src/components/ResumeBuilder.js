@@ -342,6 +342,19 @@ const ResumeBuilder = () => {
           onClose={() => setShowSkillsImport(false)}
         />
       )}
+
+      {/* Global AI Assistant Panel - Shows as overlay on all tabs */}
+      {showAIPanel && (
+        <div className="ai-assistant-overlay">
+          <div className="ai-assistant-backdrop" onClick={() => setShowAIPanel(false)} />
+          <div className="ai-assistant-sidebar">
+            <AIAssistant 
+              resumeData={resumeData}
+              onClose={() => setShowAIPanel(false)}
+            />
+          </div>
+        </div>
+      )}
     </div>
   );
 };
