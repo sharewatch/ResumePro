@@ -158,7 +158,9 @@
   border-radius: 10px !important;
 }
 
-.analyze-btn {
+.analyze-btn,
+.jd-actions .analyze-btn,
+button.analyze-btn {
   flex: 1;
   background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%) !important;
   color: white !important;
@@ -168,7 +170,9 @@
   box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3) !important;
 }
 
-.analyze-btn:hover {
+.analyze-btn:hover,
+.jd-actions .analyze-btn:hover,
+button.analyze-btn:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(124, 58, 237, 0.4) !important;
 }
