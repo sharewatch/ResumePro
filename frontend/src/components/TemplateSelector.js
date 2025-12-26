@@ -202,6 +202,9 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate }) => {
             className={`template-card ${selectedTemplate === template.id ? 'selected' : ''}`}
             onClick={() => onSelectTemplate(template.id)}
           >
+            {template.featured && (
+              <div className="featured-badge">Most Popular</div>
+            )}
             {selectedTemplate === template.id && (
               <div className="selected-badge">
                 <Check size={16} />
