@@ -806,6 +806,23 @@ async def export_docx(request: ExportRequest):
     doc = Document()
     data = request.resumeData
     
+    # Handle photo if present
+    if data.personalInfo.photo and data.personalInfo.photo.startswith('data:image'):
+        try:
+            # Extract base64 data from data URL
+            photo_data = data.personalInfo.photo.split(',')[1]
+            photo_bytes = base64.b64decode(photo_data)
+            photo_buffer = io.BytesIO(photo_bytes)
+            
+            # Add photo to document
+            doc.add_picture(photo_buffer, width=Inches(1.2))
+            # Center the last paragraph (the picture)
+            last_paragraph = doc.paragraphs[-1] if doc.paragraphs else None
+            if last_paragraph:
+                last_paragraph.alignment = WD_PARAGRAPH_ALIGNMENT.CENTER
+        except Exception as e:
+            logging.error(f"Photo processing error in DOCX: {e}")
+    
     name_para = doc.add_heading(data.personalInfo.fullName, 0)
     name_para.alignment = WD_PARAGRAPH_ALIGNMENT.CENTER
     
