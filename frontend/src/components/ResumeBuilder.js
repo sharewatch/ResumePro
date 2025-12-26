@@ -263,15 +263,6 @@ const ResumeBuilder = () => {
                 onOpenSkillsImport={() => setShowSkillsImport(true)}
               />
             </div>
-            {/* AI Assistant Panel */}
-            {showAIPanel && (
-              <div className="ai-panel">
-                <AIAssistant 
-                  resumeData={resumeData}
-                  onClose={() => setShowAIPanel(false)}
-                />
-              </div>
-            )}
           </div>
         ) : mainTab === 'preview' ? (
           <div className="builder-workspace">
@@ -284,15 +275,6 @@ const ResumeBuilder = () => {
                 customization={customization}
               />
             </div>
-            {/* AI Assistant Panel */}
-            {showAIPanel && (
-              <div className="ai-panel">
-                <AIAssistant 
-                  resumeData={resumeData}
-                  onClose={() => setShowAIPanel(false)}
-                />
-              </div>
-            )}
           </div>
         ) : mainTab === 'cover-letter' ? (
           <CoverLetter 
