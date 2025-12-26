@@ -154,23 +154,30 @@
 /* Main Navigation - Centered */
 .main-navigation {
   display: flex;
-  flex-direction: column;
-  align-items: center;
+  justify-content: center;
   padding: 1rem 2rem 0;
   background: transparent;
-}
-
-.stepping-stones-label {
-  font-size: 1.125rem;
-  font-weight: 600;
-  color: #1f2937;
-  margin-bottom: 0.75rem;
-  text-align: center;
 }
 
 .main-navigation .main-tabs {
   width: 100%;
   max-width: 1400px;
+}
+
+.main-navigation .main-tabs [role="tablist"] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+}
+
+.stepping-stones-label {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+  text-align: center;
+  letter-spacing: -0.02em;
 }
 
 /* Modern Tabs with Pastel Colors */
