@@ -11,12 +11,24 @@ import {
   CreativeBrian,
   SimpleAaron,
   SimpleLiliMai,
-  SmartTemplate
+  SmartTemplate,
+  SidebarTemplate
 } from './TemplateGallery';
 import './TemplateSelector.css';
 import './TemplatePreviewStyles.css';
 
 const templates = [
+  {
+    id: 'sidebar',
+    name: 'Sidebar',
+    category: 'Most Popular',
+    description: '62/38 split layout with coloured sidebar. 20 colour options available.',
+    color: '#0d9488',
+    layout: 'two-column',
+    preview: '/templates/sidebar.svg',
+    featured: true,
+    newTemplate: true
+  },
   {
     id: 'smart',
     name: 'Smart',
