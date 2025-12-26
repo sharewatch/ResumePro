@@ -229,10 +229,10 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate, resumeData }) =>
             <div className="template-preview">
               <div className="template-preview-inner">
                 {/* Sidebar Template - Featured */}
-                {template.id === 'sidebar' && <SidebarTemplate colorScheme="teal" />}
+                {template.id === 'sidebar' && <SidebarTemplate colorScheme="teal" resumeData={resumeData} />}
                 
                 {/* Smart Template - Featured */}
-                {template.id === 'smart' && <SmartTemplate colorScheme="blue" />}
+                {template.id === 'smart' && <SmartTemplate colorScheme="blue" resumeData={resumeData} />}
                 
                 {/* Professional Templates */}
                 {template.id === 'professional' && <ProfessionalPeter colorScheme="navy" />}
@@ -258,7 +258,7 @@ const TemplateSelector = ({ selectedTemplate, onSelectTemplate, resumeData }) =>
                 {template.id === 'healthcare' && <SimpleLiliMai colorScheme="classic" />}
                 
                 {/* Fallback based on layout */}
-                {!['professional', 'executive', 'corporate', 'sales', 'modern', 'technical', 'startup', 'marketing', 'creative', 'designer', 'portfolio', 'simple', 'minimal', 'academic', 'healthcare'].includes(template.id) && (
+                {!['sidebar', 'smart', 'professional', 'executive', 'corporate', 'sales', 'modern', 'technical', 'startup', 'marketing', 'creative', 'designer', 'portfolio', 'simple', 'minimal', 'academic', 'healthcare'].includes(template.id) && (
                   template.layout === 'two-column' ? <ModernSiobhan colorScheme="electric" /> :
                   template.layout === 'creative' ? <CreativeLillian colorScheme="vibrant" /> :
                   template.layout === 'minimal' ? <SimpleAaron colorScheme="classic" /> :
