@@ -48,17 +48,21 @@ const ExportDialog = ({ resumeData, template, onClose }) => {
   };
 
   return (
-    <Dialog open={true} onOpenChange={onClose}>
-      <DialogContent className="export-dialog">
-        <DialogHeader>
-          <DialogTitle className="export-title">
+    <div className="export-dialog-overlay">
+      <div className="export-dialog-backdrop" onClick={onClose} />
+      <div className="export-dialog-content">
+        <button className="export-dialog-close" onClick={onClose}>
+          <X size={20} />
+        </button>
+        <div className="export-dialog-header">
+          <h2 className="export-title">
             <FileText size={24} />
             Export Resume
-          </DialogTitle>
-          <DialogDescription>
+          </h2>
+          <p className="export-description">
             Choose your preferred format. Your resume will be optimised for ATS compatibility.
-          </DialogDescription>
-        </DialogHeader>
+          </p>
+        </div>
 
         {error && (
           <div className="export-error">
@@ -87,7 +91,7 @@ const ExportDialog = ({ resumeData, template, onClose }) => {
                 </ul>
               </div>
               <Button 
-                className="export-btn"
+                className="download-btn"
                 disabled={exporting}
                 onClick={(e) => {
                   e.stopPropagation();
@@ -105,7 +109,7 @@ const ExportDialog = ({ resumeData, template, onClose }) => {
               </div>
               <div className="export-info">
                 <h3 className="export-format">DOCX Format</h3>
-                <p className="export-desc">Editable for further customization</p>
+                <p className="export-desc">Editable for further customisation</p>
                 <ul className="export-features">
                   <li>Easy to edit in Word</li>
                   <li>Preserve formatting</li>
@@ -113,7 +117,7 @@ const ExportDialog = ({ resumeData, template, onClose }) => {
                 </ul>
               </div>
               <Button 
-                className="export-btn"
+                className="download-btn"
                 disabled={exporting}
                 onClick={(e) => {
                   e.stopPropagation();
@@ -126,8 +130,8 @@ const ExportDialog = ({ resumeData, template, onClose }) => {
             </div>
           </div>
         )}
-      </DialogContent>
-    </Dialog>
+      </div>
+    </div>
   );
 };
 
