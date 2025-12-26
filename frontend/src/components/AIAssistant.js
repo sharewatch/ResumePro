@@ -66,7 +66,7 @@ const AIAssistant = ({ resumeData, onClose }) => {
           <Target className="ai-icon" size={24} />
           <div>
             <h2 className="ai-title">Jobspec AI Assistant</h2>
-            <p className="ai-subtitle">Optimise for ATS & Impact</p>
+            <p className="ai-subtitle">Optimise for Applicant Tracking System (ATS) & Impact</p>
           </div>
         </div>
         <Button variant="ghost" size="sm" onClick={onClose}>
@@ -79,7 +79,7 @@ const AIAssistant = ({ resumeData, onClose }) => {
         <Tabs defaultValue="ats" className="ai-tabs">
           <TabsList className="ai-tabs-list">
             <TabsTrigger value="ats">ATS Score</TabsTrigger>
-            <TabsTrigger value="impact">Impact</TabsTrigger>
+            <TabsTrigger value="impact">Impact Statements</TabsTrigger>
           </TabsList>
 
           {/* ATS Optimization Tab */}
