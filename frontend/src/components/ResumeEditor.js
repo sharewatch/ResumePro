@@ -218,13 +218,17 @@ const ResumeEditor = ({ resumeData, setResumeData, selectedTemplate, setSelected
               {resumeData.personalInfo.photo && (
                 <div className="photo-preview">
                   <img src={resumeData.personalInfo.photo} alt="Profile" />
+                  <div className="photo-preview-info">
+                    <div className="photo-preview-status">Photo Added</div>
+                    <div className="photo-preview-hint">Will be included in PDF & DOCX exports</div>
+                  </div>
                   <Button
-                    variant="ghost"
+                    variant="outline"
                     size="sm"
                     onClick={() => updatePersonalInfo('photo', '')}
                     className="remove-photo-btn"
                   >
-                    Remove Photo
+                    Remove
                   </Button>
                 </div>
               )}
